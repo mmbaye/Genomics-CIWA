@@ -48,14 +48,14 @@ for (region in list) {
     dplyr::filter(Area == region)
   
   milletArea <- stats_area |>
-    dplyr::filter(Item == "Millet" & Element == "Area harvested") |>
+    dplyr::filter(Item %in% c("Millet", "Fonio") & Element == "Area harvested") |>
     dplyr::summarise_at(vars(10:70), sum, na.rm = TRUE) |>
     t() |>
     as.data.frame() |>
     tibble::rownames_to_column(var = "Year")
   
   milletProd <- stats_area |>
-    dplyr::filter(Item == "Millet" & Element == "Production") |>
+    dplyr::filter(Item %in% c("Millet", "Fonio") & Element == "Production") |>
     summarise_at(vars(10:70), sum, na.rm = TRUE) |>
     t() |>
     as.data.frame() |>
@@ -105,41 +105,8 @@ df_sorghum <- left_join(df_sorghumArea, df_sorghumProd, by = c("Year", "Region")
   dplyr::rename(Area_ha = V1.x, Prod_t = V1.y) |>
   mutate(Crop = "Sorghum")
 
-## 3. Fonio
-## Initialize data frames
-df_fonioArea <- data.frame()
-df_fonioProd <- data.frame()
-
-## Run loop
-for (region in list) {
-  stats_area <- rawStats |> 
-    dplyr::filter(`Area` == region) 
-  
-  fonioArea <- stats_area |> 
-    dplyr::filter(Item == "Fonio" & Element == "Area harvested") |>
-    dplyr::summarise_at(vars(10:70), sum, na.rm = TRUE) |>
-    t() |>
-    as.data.frame() |>
-    tibble::rownames_to_column(var = "Year")
-  
-  fonioProd <- stats_area |> 
-    dplyr::filter(Item == "Fonio" & Element == "Production") |>
-    dplyr::summarise_at(vars(10:70), sum, na.rm = TRUE) |>
-    t() |>
-    as.data.frame() |>
-    tibble::rownames_to_column(var = "Year")  
-  
-  fonioArea$Region <- fonioProd$Region <- region
-  
-  df_fonioArea <- bind_rows(df_fonioArea, fonioArea)
-  df_fonioProd <- bind_rows(df_fonioProd, fonioProd) 
-}
-df_fonio <- left_join(df_fonioArea, df_fonioProd, by = c("Year", "Region")) |> 
-  dplyr::rename(Area_ha = V1.x, Prod_t = V1.y) |>
-  dplyr::mutate(Crop = "Fonio")
-
 # Join crop specific data frames together
-regionCrops <- rbind(df_millet, df_sorghum, df_fonio)
+regionCrops <- rbind(df_millet, df_sorghum)
 
 # Convert year to integer
 regionCrops$Year <- gsub("Y", "", regionCrops$Year) |> as.integer()

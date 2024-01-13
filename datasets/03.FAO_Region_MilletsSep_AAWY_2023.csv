@@ -1,65 +1,65 @@
 "Year","Region","Crop","Area_ha","Prod_t","AAWY_t_per_ha"
-1961,"World","Millet",43401259,25714068,0.592472858909462
-1962,"World","Millet",43001571,24160729,0.561856891228462
-1963,"World","Millet",43791073,25036427,0.571724447126473
-1964,"World","Millet",43354007,27292542,0.629527554396529
-1965,"World","Millet",43498790,23307950,0.535829847221038
-1966,"World","Millet",43204566,26976859,0.624398333268757
-1967,"World","Millet",45261862,29837771,0.659225442382375
-1968,"World","Millet",43246634,26806393,0.619849234971674
-1969,"World","Millet",45569151,30545349,0.670307616659349
-1970,"World","Millet",45115572,33274862,0.737547159991677
-1971,"World","Millet",43520988,29747215,0.683514239152843
-1972,"World","Millet",41430167,24281371,0.586079486476605
-1973,"World","Millet",45640447,31843997,0.697714397933044
-1974,"World","Millet",42209775,27665306,0.655424152343859
-1975,"World","Millet",41238592,27405978,0.664571137637289
-1976,"World","Millet",40219202,27490830,0.683524998830161
-1977,"World","Millet",40320543,26600727,0.659731368201068
-1978,"World","Millet",39076807,28452598,0.728119828214214
-1979,"World","Millet",37334579,24310666,0.651156827026227
-1980,"World","Millet",38372337,24853542,0.647694249114929
-1981,"World","Millet",37380058,26956983,0.721159474926443
-1982,"World","Millet",35597074,26140792,0.73435226726781
-1983,"World","Millet",37606619,31080067,0.826452040264508
-1984,"World","Millet",35699875,27071433,0.758306100511556
-1985,"World","Millet",36674026,27271341,0.743614595245147
-1986,"World","Millet",37893982,26187438,0.691071157420194
-1987,"World","Millet",34022287,25136984,0.73883875002289
-1988,"World","Millet",39400990,30654936,0.778024511566841
-1989,"World","Millet",37928177,30004689,0.7910923058601
-1990,"World","Millet",37465401,30004311,0.800853859805211
-1991,"World","Millet",36892998,25040629.3,0.67873663452344
-1992,"World","Millet",37736322,29934671.4,0.793258850186831
-1993,"World","Millet",35961553,26512049.31,0.737233158701461
-1994,"World","Millet",38515937,28047003.63,0.728192167050226
-1995,"World","Millet",36115235,25818375.11,0.714888747366589
-1996,"World","Millet",36102326,28593915.99,0.792024203371273
-1997,"World","Millet",36248676,27456325.19,0.757443532282393
-1998,"World","Millet",36498650,29078272.25,0.79669445993208
-1999,"World","Millet",36146575,27319543.44,0.755798950246323
-2000,"World","Millet",37116850,27672184.51,0.745542375228501
-2001,"World","Millet",35006858,28904169.6,0.825671632684087
-2002,"World","Millet",33192895,23955912.4,0.721718078522527
-2003,"World","Millet",37725879,34820406.51,0.922984631053924
-2004,"World","Millet",33918500,29638141.28,0.873804598670342
-2005,"World","Millet",35566780,30998688.62,0.871562975900545
-2006,"World","Millet",36226930,31997333.34,0.883247168335821
-2007,"World","Millet",35730832,33666253.19,0.94221856322853
-2008,"World","Millet",35594547,34398213.09,0.966389966699113
-2009,"World","Millet",33867117,25912572.38,0.76512483716875
-2010,"World","Millet",36010645,32799461.28,0.910826820236072
-2011,"World","Millet",33968686,27049333.85,0.796302036822973
-2012,"World","Millet",31310949,26687092.05,0.852324598976543
-2013,"World","Millet",31230779,26424607.33,0.846107851808628
-2014,"World","Millet",32299048,28888290.02,0.894400665307535
-2015,"World","Millet",29772230,28575206.25,0.959793950604305
-2016,"World","Millet",31497317,27725983.06,0.88026491462749
-2017,"World","Millet",31337031,28913011.89,0.922646816477285
-2018,"World","Millet",32458976,31471641.33,0.969582075848603
-2019,"World","Millet",30563470,28273641.59,0.92507956688164
-2020,"World","Millet",31136763,30825051.54,0.989988957426307
-2021,"World","Millet",30934728,30089625.23,0.972681099054758
+1961,"World","Millet",43709216,25892551,0.592381958990067
+1962,"World","Millet",43266779,24335285,0.562447345571992
+1963,"World","Millet",44072614,25213312,0.572085694758201
+1964,"World","Millet",43639207,27477187,0.629644507518205
+1965,"World","Millet",43785010,23488820,0.53645802524654
+1966,"World","Millet",43489421,27159422,0.624506405822234
+1967,"World","Millet",45552232,30023586,0.659102412369168
+1968,"World","Millet",43538847,26991993,0.619951947739911
+1969,"World","Millet",45844201,30721549,0.67012944559771
+1970,"World","Millet",45372772,33449352,0.737212000183723
+1971,"World","Millet",43741088,29903815,0.68365503391228
+1972,"World","Millet",41659267,24444421,0.586770309712842
+1973,"World","Millet",45870035,32005589,0.6977450311516
+1974,"World","Millet",42426435,27826786,0.655883201122131
+1975,"World","Millet",41451342,27574103,0.665216170805761
+1976,"World","Millet",40431452,27658055,0.68407276097826
+1977,"World","Millet",40527413,26760412,0.660303977458418
+1978,"World","Millet",39281357,28606727,0.728252005143305
+1979,"World","Millet",37514131,24442247,0.651547732773018
+1980,"World","Millet",38577457,25002209,0.648104124644608
+1981,"World","Millet",37602716,27124539,0.721345208149326
+1982,"World","Millet",35794578,26281550,0.734232709769619
+1983,"World","Millet",37815206,31246699,0.826299848796275
+1984,"World","Millet",35928243,27252617,0.758529076971562
+1985,"World","Millet",36883040,27453722,0.744345422720036
+1986,"World","Millet",38101602,26367008,0.692018356603484
+1987,"World","Millet",34238573,25315299,0.739379500424857
+1988,"World","Millet",39630422,30845906,0.778339074966196
+1989,"World","Millet",38168580,30183555,0.790795858792756
+1990,"World","Millet",37739210,30178196,0.799650973086082
+1991,"World","Millet",37192831,25226211.3,0.678254669562529
+1992,"World","Millet",38033264,30099185.4,0.791391067566539
+1993,"World","Millet",36275903,26718965.31,0.736548592877206
+1994,"World","Millet",38846994,28239267.63,0.726935721976326
+1995,"World","Millet",36444600,26032333.11,0.714298774304012
+1996,"World","Millet",36431827,28812182.99,0.790851992956598
+1997,"World","Millet",36585910,27679341.19,0.756557406662838
+1998,"World","Millet",36836362,29314510.25,0.795803620618127
+1999,"World","Millet",36512218,27577681.44,0.755300087220119
+2000,"World","Millet",37497566,27982142.06,0.746238890812273
+2001,"World","Millet",35407874,29216833.6,0.825150744718533
+2002,"World","Millet",33610542,24274303.4,0.722222908514834
+2003,"World","Millet",38145748,35148676.51,0.921431046784035
+2004,"World","Millet",34347183,29976554.28,0.872751464945466
+2005,"World","Millet",36048757,31369805.99,0.87020492800903
+2006,"World","Millet",36686285,32364191.34,0.882187753270739
+2007,"World","Millet",36147165,34038877.19,0.941674877960692
+2008,"World","Millet",36047084,34881540.09,0.967666069466257
+2009,"World","Millet",34374031,26417755.38,0.768538184538206
+2010,"World","Millet",36564086,33359335.79,0.912352514158292
+2011,"World","Millet",34572326,27631082.65,0.799225445519633
+2012,"World","Millet",32023205,27262813.07,0.851345549891087
+2013,"World","Millet",31948277,27034960.43,0.846210280134982
+2014,"World","Millet",33095906,29516896.14,0.891859438445347
+2015,"World","Millet",30658782,29219132.68,0.9530428403842
+2016,"World","Millet",32381857,28366094.51,0.875987269970342
+2017,"World","Millet",32224364,29574887.22,0.917780323608559
+2018,"World","Millet",33352230,32114928.34,0.962901981066933
+2019,"World","Millet",31430036,28905401.58,0.919674466169876
+2020,"World","Millet",32017111,31482019.08,0.983287314086521
+2021,"World","Millet",31828068,30754054.02,0.966255759539033
 1961,"Eastern Africa","Millet",1610600,1107070,0.687364957158823
 1962,"Eastern Africa","Millet",1658790,1185469,0.714658877856751
 1963,"Eastern Africa","Millet",1639900,1177244,0.717875480212208
@@ -304,67 +304,67 @@
 2019,"Southern Africa","Millet",85562,25947.98,0.303265234566747
 2020,"Southern Africa","Millet",375084,108694.44,0.289786927728189
 2021,"Southern Africa","Millet",332648,93103.66,0.279886426492869
-1961,"Western Africa","Millet",8604651,4741443,0.551032575289805
-1962,"Western Africa","Millet",8892411,4880573,0.548846988741299
-1963,"Western Africa","Millet",9022146,5185573,0.57476048381394
-1964,"Western Africa","Millet",8579961,5027837,0.585997651970679
-1965,"Western Africa","Millet",9330970,5044460,0.54061474852025
-1966,"Western Africa","Millet",8777900,4089080,0.465838070609143
-1967,"Western Africa","Millet",9255379,5241432,0.566311979228511
-1968,"Western Africa","Millet",9054367,4869394,0.537795077226271
-1969,"Western Africa","Millet",10135308,5933854,0.585463608999352
-1970,"Western Africa","Millet",10185967,5517394,0.541666196248231
-1971,"Western Africa","Millet",9958124,5392369,0.541504504262048
-1972,"Western Africa","Millet",8481217,4580846,0.540116589399847
-1973,"Western Africa","Millet",10533350,5876225,0.557868579321868
-1974,"Western Africa","Millet",10091400,7173636,0.710866282180867
-1975,"Western Africa","Millet",9258750,5916996,0.639070716889429
-1976,"Western Africa","Millet",9446379,5578312,0.590523839875576
-1977,"Western Africa","Millet",8917756,5200473,0.583159373277313
-1978,"Western Africa","Millet",7679457,5325700,0.693499553418946
-1979,"Western Africa","Millet",8168976,5181830,0.634330422809419
-1980,"Western Africa","Millet",8689807,5186641,0.596864924618004
-1981,"Western Africa","Millet",7833452,6083981,0.776666659858259
-1982,"Western Africa","Millet",7782733,5807656,0.746223209764488
-1983,"Western Africa","Millet",7784409,5652708,0.726157631234433
-1984,"Western Africa","Millet",8185415,5776168,0.705665870331559
-1985,"Western Africa","Millet",8948222,7660071,0.856043915763377
-1986,"Western Africa","Millet",10510588,7900960,0.751714366503568
-1987,"Western Africa","Millet",10350466,7400992,0.715039496772416
-1988,"Western Africa","Millet",11048713,8467267,0.76635776492701
-1989,"Western Africa","Millet",11601952,8769016,0.755822468494957
-1990,"Western Africa","Millet",13030752,8972800,0.688586506749572
-1991,"Western Africa","Millet",12855428,8773215,0.682452190623292
-1992,"Western Africa","Millet",13161760,8777655,0.666905869731708
-1993,"Western Africa","Millet",13932721,9384174,0.673534911091667
-1994,"Western Africa","Millet",14407874,9153421,0.6353068467978
-1995,"Western Africa","Millet",14332899,10130633,0.706809766816887
-1996,"Western Africa","Millet",13993629,10122914,0.723394481874573
-1997,"Western Africa","Millet",13458138,9394695,0.698067964528228
-1998,"Western Africa","Millet",14505151,11074799,0.763508011740105
-1999,"Western Africa","Millet",14773828,11185082,0.757087601128157
-2000,"Western Africa","Millet",14663703,10392837,0.708745737689859
-2001,"Western Africa","Millet",13402254,10767909,0.803440152678796
-2002,"Western Africa","Millet",14515990,11213985,0.772526365752525
-2003,"Western Africa","Millet",15175342,12709139,0.837486166703854
-2004,"Western Africa","Millet",14027915,11625751,0.828758300859394
-2005,"Western Africa","Millet",14936833,13541770,0.906602490635063
-2006,"Western Africa","Millet",15513073,14288996,0.921093841304041
-2007,"Western Africa","Millet",15482069,14022569,0.905729654092098
-2008,"Western Africa","Millet",16553445,16723308,1.01026148937578
-2009,"Western Africa","Millet",14812280,11619935,0.784479837000111
-2010,"Western Africa","Millet",16052330,13131627.08,0.81805115394463
-2011,"Western Africa","Millet",14754280,7414052,0.502501782533611
-2012,"Western Africa","Millet",13100968,9236562.66,0.705029022282934
-2013,"Western Africa","Millet",13298091,7941785.8,0.597212472075879
-2014,"Western Africa","Millet",13229370,8862542.29,0.669914159933542
-2015,"Western Africa","Millet",12862221,9404232.51,0.731151525852339
-2016,"Western Africa","Millet",13785894,9408086.6,0.682442981209634
-2017,"Western Africa","Millet",13757087,9144883.92,0.664739847905301
-2018,"Western Africa","Millet",13847165,10264040.57,0.741237688003284
-2019,"Western Africa","Millet",13270736,9474466.95,0.71393681179401
-2020,"Western Africa","Millet",13653556,10109277,0.74041348642068
-2021,"Western Africa","Millet",12691978,7966696.45,0.627695419106462
+1961,"Western Africa","Millet",8912608,4919926,0.552018668385281
+1962,"Western Africa","Millet",9157619,5055129,0.552013465508884
+1963,"Western Africa","Millet",9303687,5362458,0.576379880363559
+1964,"Western Africa","Millet",8865161,5212482,0.587973754791368
+1965,"Western Africa","Millet",9617190,5225330,0.543332303926615
+1966,"Western Africa","Millet",9062755,4271643,0.471340447799814
+1967,"Western Africa","Millet",9545749,5427247,0.568551194882664
+1968,"Western Africa","Millet",9346580,5054994,0.540838895082479
+1969,"Western Africa","Millet",10410358,6110054,0.586920641922209
+1970,"Western Africa","Millet",10443167,5691884,0.545034279352231
+1971,"Western Africa","Millet",10178224,5548969,0.545180475493564
+1972,"Western Africa","Millet",8710317,4743896,0.544629546777689
+1973,"Western Africa","Millet",10762938,6037817,0.560982233661478
+1974,"Western Africa","Millet",10308060,7335116,0.711590347747297
+1975,"Western Africa","Millet",9471500,6085121,0.642466451987542
+1976,"Western Africa","Millet",9658629,5745537,0.594860512811912
+1977,"Western Africa","Millet",9124626,5360158,0.587438652280104
+1978,"Western Africa","Millet",7884007,5479829,0.695056333663834
+1979,"Western Africa","Millet",8348528,5313411,0.636448844634647
+1980,"Western Africa","Millet",8894927,5335308,0.599814703369685
+1981,"Western Africa","Millet",8056110,6251537,0.77599945879587
+1982,"Western Africa","Millet",7980237,5948414,0.745393150604424
+1983,"Western Africa","Millet",7992996,5819340,0.728054912075522
+1984,"Western Africa","Millet",8413783,5957352,0.708046784662737
+1985,"Western Africa","Millet",9157236,7842452,0.856421304419805
+1986,"Western Africa","Millet",10718208,8080530,0.75390680979507
+1987,"Western Africa","Millet",10566752,7579307,0.717278781597221
+1988,"Western Africa","Millet",11278145,8658237,0.767700450739018
+1989,"Western Africa","Millet",11842355,8947882,0.755582990038721
+1990,"Western Africa","Millet",13304561,9146685,0.687484915887116
+1991,"Western Africa","Millet",13155261,8958797,0.681004884661733
+1992,"Western Africa","Millet",13458702,8942169,0.664415409450332
+1993,"Western Africa","Millet",14247071,9591090,0.673197318943662
+1994,"Western Africa","Millet",14738931,9345685,0.634081603340161
+1995,"Western Africa","Millet",14662264,10344591,0.705524808447045
+1996,"Western Africa","Millet",14323130,10341181,0.721991701534511
+1997,"Western Africa","Millet",13795372,9617711,0.697169384051405
+1998,"Western Africa","Millet",14842863,11311037,0.762052240191127
+1999,"Western Africa","Millet",15139471,11443220,0.755853358416552
+2000,"Western Africa","Millet",15044419,10702794.55,0.711412953202114
+2001,"Western Africa","Millet",13803270,11080573,0.802749855650147
+2002,"Western Africa","Millet",14933637,11532376,0.772241618033169
+2003,"Western Africa","Millet",15595211,13037409,0.835987983747062
+2004,"Western Africa","Millet",14456598,11964164,0.827591941063866
+2005,"Western Africa","Millet",15418810,13912887.37,0.90233211058441
+2006,"Western Africa","Millet",15972428,14655854,0.917572081088736
+2007,"Western Africa","Millet",15898402,14395193,0.905449050791394
+2008,"Western Africa","Millet",17005982,17206635,1.01179896579921
+2009,"Western Africa","Millet",15319194,12125118,0.791498430008785
+2010,"Western Africa","Millet",16605771,13691501.59,0.824502613579339
+2011,"Western Africa","Millet",15357920,7995800.8,0.520630449956765
+2012,"Western Africa","Millet",13813224,9812283.68,0.710354344503499
+2013,"Western Africa","Millet",14015589,8552138.9,0.610187620370432
+2014,"Western Africa","Millet",14026228,9491148.41,0.676671476465376
+2015,"Western Africa","Millet",13748773,10048158.94,0.730840413177234
+2016,"Western Africa","Millet",14670434,10048198.05,0.684928479280163
+2017,"Western Africa","Millet",14644420,9806759.25,0.669658426212851
+2018,"Western Africa","Millet",14740419,10907327.58,0.739960484162628
+2019,"Western Africa","Millet",14137302,10106226.94,0.7148624921502
+2020,"Western Africa","Millet",14533904,10766244.54,0.740767555640934
+2021,"Western Africa","Millet",13585318,8631125.24,0.635327435103102
 1961,"Northern America","Millet",97000,112000,1.15463917525773
 1962,"Northern America","Millet",99000,116000,1.17171717171717
 1963,"Northern America","Millet",95200,119000,1.25
@@ -1951,979 +1951,3 @@
 2019,"Europe","Sorghum",322490,1369783.42,4.24752215572576
 2020,"Europe","Sorghum",323557,1312704.95,4.05710570316822
 2021,"Europe","Sorghum",285611,1147790.96,4.01872112768766
-1961,"World","Fonio",307957,178483,0.579571173897655
-1962,"World","Fonio",265208,174556,0.658185273445748
-1963,"World","Fonio",281541,176885,0.62827438987572
-1964,"World","Fonio",285200,184645,0.64742286115007
-1965,"World","Fonio",286220,180870,0.631926490112501
-1966,"World","Fonio",284855,182563,0.640898000737217
-1967,"World","Fonio",290370,185815,0.639924923373627
-1968,"World","Fonio",292213,185600,0.635153124604313
-1969,"World","Fonio",275050,176200,0.640610798036721
-1970,"World","Fonio",257200,174490,0.678421461897356
-1971,"World","Fonio",220100,156600,0.711494775102226
-1972,"World","Fonio",229100,163050,0.711697948494107
-1973,"World","Fonio",229588,161592,0.703834695193129
-1974,"World","Fonio",216660,161480,0.745315240468937
-1975,"World","Fonio",212750,168125,0.790246768507638
-1976,"World","Fonio",212250,167225,0.787868080094228
-1977,"World","Fonio",206870,159685,0.771909895103205
-1978,"World","Fonio",204550,154129,0.753502811048643
-1979,"World","Fonio",179552,131581,0.732829486722509
-1980,"World","Fonio",205120,148667,0.724780616224649
-1981,"World","Fonio",222658,167556,0.752526295933674
-1982,"World","Fonio",197504,140758,0.712684300064809
-1983,"World","Fonio",208587,166632,0.798860906959686
-1984,"World","Fonio",228368,181184,0.793386113641141
-1985,"World","Fonio",209014,182381,0.872577913441205
-1986,"World","Fonio",207620,179570,0.864897408727483
-1987,"World","Fonio",216286,178315,0.824440786736081
-1988,"World","Fonio",229432,190970,0.832359914920325
-1989,"World","Fonio",240403,178866,0.744025656917759
-1990,"World","Fonio",273809,173885,0.635059475765954
-1991,"World","Fonio",299833,185582,0.618951216177005
-1992,"World","Fonio",296942,164514,0.554027385819453
-1993,"World","Fonio",314350,206916,0.6582344520439
-1994,"World","Fonio",331057,192264,0.580757996357123
-1995,"World","Fonio",329365,213958,0.649607578218694
-1996,"World","Fonio",329501,218267,0.662416806018798
-1997,"World","Fonio",337234,223016,0.661309357893925
-1998,"World","Fonio",337712,236238,0.699525039086559
-1999,"World","Fonio",365643,258138,0.70598370541758
-2000,"World","Fonio",380716,309957.55,0.814143744943738
-2001,"World","Fonio",401016,312664,0.779679613780996
-2002,"World","Fonio",417647,318391,0.762344755259825
-2003,"World","Fonio",419869,328270,0.781839097432771
-2004,"World","Fonio",428683,338413,0.789424819738595
-2005,"World","Fonio",481977,371117.37,0.769989792044019
-2006,"World","Fonio",459355,366858,0.798637219579628
-2007,"World","Fonio",416333,372624,0.895014327473441
-2008,"World","Fonio",452537,483327,1.06803863551489
-2009,"World","Fonio",506914,505183,0.996585219583598
-2010,"World","Fonio",553441,559874.51,1.01162456341326
-2011,"World","Fonio",603640,581748.8,0.963734676297131
-2012,"World","Fonio",712256,575721.02,0.808306311213946
-2013,"World","Fonio",717498,610353.1,0.850668712665401
-2014,"World","Fonio",796858,628606.12,0.788855881474491
-2015,"World","Fonio",886552,643926.43,0.726326746767251
-2016,"World","Fonio",884540,640111.45,0.723665916747688
-2017,"World","Fonio",887333,661875.33,0.745915377879556
-2018,"World","Fonio",893254,643287.01,0.720161353881427
-2019,"World","Fonio",866566,631759.99,0.729038515242924
-2020,"World","Fonio",880348,656967.54,0.746258911248733
-2021,"World","Fonio",893340,664428.79,0.743758020462534
-1961,"Eastern Africa","Fonio",0,0,0
-1962,"Eastern Africa","Fonio",0,0,0
-1963,"Eastern Africa","Fonio",0,0,0
-1964,"Eastern Africa","Fonio",0,0,0
-1965,"Eastern Africa","Fonio",0,0,0
-1966,"Eastern Africa","Fonio",0,0,0
-1967,"Eastern Africa","Fonio",0,0,0
-1968,"Eastern Africa","Fonio",0,0,0
-1969,"Eastern Africa","Fonio",0,0,0
-1970,"Eastern Africa","Fonio",0,0,0
-1971,"Eastern Africa","Fonio",0,0,0
-1972,"Eastern Africa","Fonio",0,0,0
-1973,"Eastern Africa","Fonio",0,0,0
-1974,"Eastern Africa","Fonio",0,0,0
-1975,"Eastern Africa","Fonio",0,0,0
-1976,"Eastern Africa","Fonio",0,0,0
-1977,"Eastern Africa","Fonio",0,0,0
-1978,"Eastern Africa","Fonio",0,0,0
-1979,"Eastern Africa","Fonio",0,0,0
-1980,"Eastern Africa","Fonio",0,0,0
-1981,"Eastern Africa","Fonio",0,0,0
-1982,"Eastern Africa","Fonio",0,0,0
-1983,"Eastern Africa","Fonio",0,0,0
-1984,"Eastern Africa","Fonio",0,0,0
-1985,"Eastern Africa","Fonio",0,0,0
-1986,"Eastern Africa","Fonio",0,0,0
-1987,"Eastern Africa","Fonio",0,0,0
-1988,"Eastern Africa","Fonio",0,0,0
-1989,"Eastern Africa","Fonio",0,0,0
-1990,"Eastern Africa","Fonio",0,0,0
-1991,"Eastern Africa","Fonio",0,0,0
-1992,"Eastern Africa","Fonio",0,0,0
-1993,"Eastern Africa","Fonio",0,0,0
-1994,"Eastern Africa","Fonio",0,0,0
-1995,"Eastern Africa","Fonio",0,0,0
-1996,"Eastern Africa","Fonio",0,0,0
-1997,"Eastern Africa","Fonio",0,0,0
-1998,"Eastern Africa","Fonio",0,0,0
-1999,"Eastern Africa","Fonio",0,0,0
-2000,"Eastern Africa","Fonio",0,0,0
-2001,"Eastern Africa","Fonio",0,0,0
-2002,"Eastern Africa","Fonio",0,0,0
-2003,"Eastern Africa","Fonio",0,0,0
-2004,"Eastern Africa","Fonio",0,0,0
-2005,"Eastern Africa","Fonio",0,0,0
-2006,"Eastern Africa","Fonio",0,0,0
-2007,"Eastern Africa","Fonio",0,0,0
-2008,"Eastern Africa","Fonio",0,0,0
-2009,"Eastern Africa","Fonio",0,0,0
-2010,"Eastern Africa","Fonio",0,0,0
-2011,"Eastern Africa","Fonio",0,0,0
-2012,"Eastern Africa","Fonio",0,0,0
-2013,"Eastern Africa","Fonio",0,0,0
-2014,"Eastern Africa","Fonio",0,0,0
-2015,"Eastern Africa","Fonio",0,0,0
-2016,"Eastern Africa","Fonio",0,0,0
-2017,"Eastern Africa","Fonio",0,0,0
-2018,"Eastern Africa","Fonio",0,0,0
-2019,"Eastern Africa","Fonio",0,0,0
-2020,"Eastern Africa","Fonio",0,0,0
-2021,"Eastern Africa","Fonio",0,0,0
-1961,"Middle Africa","Fonio",0,0,0
-1962,"Middle Africa","Fonio",0,0,0
-1963,"Middle Africa","Fonio",0,0,0
-1964,"Middle Africa","Fonio",0,0,0
-1965,"Middle Africa","Fonio",0,0,0
-1966,"Middle Africa","Fonio",0,0,0
-1967,"Middle Africa","Fonio",0,0,0
-1968,"Middle Africa","Fonio",0,0,0
-1969,"Middle Africa","Fonio",0,0,0
-1970,"Middle Africa","Fonio",0,0,0
-1971,"Middle Africa","Fonio",0,0,0
-1972,"Middle Africa","Fonio",0,0,0
-1973,"Middle Africa","Fonio",0,0,0
-1974,"Middle Africa","Fonio",0,0,0
-1975,"Middle Africa","Fonio",0,0,0
-1976,"Middle Africa","Fonio",0,0,0
-1977,"Middle Africa","Fonio",0,0,0
-1978,"Middle Africa","Fonio",0,0,0
-1979,"Middle Africa","Fonio",0,0,0
-1980,"Middle Africa","Fonio",0,0,0
-1981,"Middle Africa","Fonio",0,0,0
-1982,"Middle Africa","Fonio",0,0,0
-1983,"Middle Africa","Fonio",0,0,0
-1984,"Middle Africa","Fonio",0,0,0
-1985,"Middle Africa","Fonio",0,0,0
-1986,"Middle Africa","Fonio",0,0,0
-1987,"Middle Africa","Fonio",0,0,0
-1988,"Middle Africa","Fonio",0,0,0
-1989,"Middle Africa","Fonio",0,0,0
-1990,"Middle Africa","Fonio",0,0,0
-1991,"Middle Africa","Fonio",0,0,0
-1992,"Middle Africa","Fonio",0,0,0
-1993,"Middle Africa","Fonio",0,0,0
-1994,"Middle Africa","Fonio",0,0,0
-1995,"Middle Africa","Fonio",0,0,0
-1996,"Middle Africa","Fonio",0,0,0
-1997,"Middle Africa","Fonio",0,0,0
-1998,"Middle Africa","Fonio",0,0,0
-1999,"Middle Africa","Fonio",0,0,0
-2000,"Middle Africa","Fonio",0,0,0
-2001,"Middle Africa","Fonio",0,0,0
-2002,"Middle Africa","Fonio",0,0,0
-2003,"Middle Africa","Fonio",0,0,0
-2004,"Middle Africa","Fonio",0,0,0
-2005,"Middle Africa","Fonio",0,0,0
-2006,"Middle Africa","Fonio",0,0,0
-2007,"Middle Africa","Fonio",0,0,0
-2008,"Middle Africa","Fonio",0,0,0
-2009,"Middle Africa","Fonio",0,0,0
-2010,"Middle Africa","Fonio",0,0,0
-2011,"Middle Africa","Fonio",0,0,0
-2012,"Middle Africa","Fonio",0,0,0
-2013,"Middle Africa","Fonio",0,0,0
-2014,"Middle Africa","Fonio",0,0,0
-2015,"Middle Africa","Fonio",0,0,0
-2016,"Middle Africa","Fonio",0,0,0
-2017,"Middle Africa","Fonio",0,0,0
-2018,"Middle Africa","Fonio",0,0,0
-2019,"Middle Africa","Fonio",0,0,0
-2020,"Middle Africa","Fonio",0,0,0
-2021,"Middle Africa","Fonio",0,0,0
-1961,"Northern Africa","Fonio",0,0,0
-1962,"Northern Africa","Fonio",0,0,0
-1963,"Northern Africa","Fonio",0,0,0
-1964,"Northern Africa","Fonio",0,0,0
-1965,"Northern Africa","Fonio",0,0,0
-1966,"Northern Africa","Fonio",0,0,0
-1967,"Northern Africa","Fonio",0,0,0
-1968,"Northern Africa","Fonio",0,0,0
-1969,"Northern Africa","Fonio",0,0,0
-1970,"Northern Africa","Fonio",0,0,0
-1971,"Northern Africa","Fonio",0,0,0
-1972,"Northern Africa","Fonio",0,0,0
-1973,"Northern Africa","Fonio",0,0,0
-1974,"Northern Africa","Fonio",0,0,0
-1975,"Northern Africa","Fonio",0,0,0
-1976,"Northern Africa","Fonio",0,0,0
-1977,"Northern Africa","Fonio",0,0,0
-1978,"Northern Africa","Fonio",0,0,0
-1979,"Northern Africa","Fonio",0,0,0
-1980,"Northern Africa","Fonio",0,0,0
-1981,"Northern Africa","Fonio",0,0,0
-1982,"Northern Africa","Fonio",0,0,0
-1983,"Northern Africa","Fonio",0,0,0
-1984,"Northern Africa","Fonio",0,0,0
-1985,"Northern Africa","Fonio",0,0,0
-1986,"Northern Africa","Fonio",0,0,0
-1987,"Northern Africa","Fonio",0,0,0
-1988,"Northern Africa","Fonio",0,0,0
-1989,"Northern Africa","Fonio",0,0,0
-1990,"Northern Africa","Fonio",0,0,0
-1991,"Northern Africa","Fonio",0,0,0
-1992,"Northern Africa","Fonio",0,0,0
-1993,"Northern Africa","Fonio",0,0,0
-1994,"Northern Africa","Fonio",0,0,0
-1995,"Northern Africa","Fonio",0,0,0
-1996,"Northern Africa","Fonio",0,0,0
-1997,"Northern Africa","Fonio",0,0,0
-1998,"Northern Africa","Fonio",0,0,0
-1999,"Northern Africa","Fonio",0,0,0
-2000,"Northern Africa","Fonio",0,0,0
-2001,"Northern Africa","Fonio",0,0,0
-2002,"Northern Africa","Fonio",0,0,0
-2003,"Northern Africa","Fonio",0,0,0
-2004,"Northern Africa","Fonio",0,0,0
-2005,"Northern Africa","Fonio",0,0,0
-2006,"Northern Africa","Fonio",0,0,0
-2007,"Northern Africa","Fonio",0,0,0
-2008,"Northern Africa","Fonio",0,0,0
-2009,"Northern Africa","Fonio",0,0,0
-2010,"Northern Africa","Fonio",0,0,0
-2011,"Northern Africa","Fonio",0,0,0
-2012,"Northern Africa","Fonio",0,0,0
-2013,"Northern Africa","Fonio",0,0,0
-2014,"Northern Africa","Fonio",0,0,0
-2015,"Northern Africa","Fonio",0,0,0
-2016,"Northern Africa","Fonio",0,0,0
-2017,"Northern Africa","Fonio",0,0,0
-2018,"Northern Africa","Fonio",0,0,0
-2019,"Northern Africa","Fonio",0,0,0
-2020,"Northern Africa","Fonio",0,0,0
-2021,"Northern Africa","Fonio",0,0,0
-1961,"Southern Africa","Fonio",0,0,0
-1962,"Southern Africa","Fonio",0,0,0
-1963,"Southern Africa","Fonio",0,0,0
-1964,"Southern Africa","Fonio",0,0,0
-1965,"Southern Africa","Fonio",0,0,0
-1966,"Southern Africa","Fonio",0,0,0
-1967,"Southern Africa","Fonio",0,0,0
-1968,"Southern Africa","Fonio",0,0,0
-1969,"Southern Africa","Fonio",0,0,0
-1970,"Southern Africa","Fonio",0,0,0
-1971,"Southern Africa","Fonio",0,0,0
-1972,"Southern Africa","Fonio",0,0,0
-1973,"Southern Africa","Fonio",0,0,0
-1974,"Southern Africa","Fonio",0,0,0
-1975,"Southern Africa","Fonio",0,0,0
-1976,"Southern Africa","Fonio",0,0,0
-1977,"Southern Africa","Fonio",0,0,0
-1978,"Southern Africa","Fonio",0,0,0
-1979,"Southern Africa","Fonio",0,0,0
-1980,"Southern Africa","Fonio",0,0,0
-1981,"Southern Africa","Fonio",0,0,0
-1982,"Southern Africa","Fonio",0,0,0
-1983,"Southern Africa","Fonio",0,0,0
-1984,"Southern Africa","Fonio",0,0,0
-1985,"Southern Africa","Fonio",0,0,0
-1986,"Southern Africa","Fonio",0,0,0
-1987,"Southern Africa","Fonio",0,0,0
-1988,"Southern Africa","Fonio",0,0,0
-1989,"Southern Africa","Fonio",0,0,0
-1990,"Southern Africa","Fonio",0,0,0
-1991,"Southern Africa","Fonio",0,0,0
-1992,"Southern Africa","Fonio",0,0,0
-1993,"Southern Africa","Fonio",0,0,0
-1994,"Southern Africa","Fonio",0,0,0
-1995,"Southern Africa","Fonio",0,0,0
-1996,"Southern Africa","Fonio",0,0,0
-1997,"Southern Africa","Fonio",0,0,0
-1998,"Southern Africa","Fonio",0,0,0
-1999,"Southern Africa","Fonio",0,0,0
-2000,"Southern Africa","Fonio",0,0,0
-2001,"Southern Africa","Fonio",0,0,0
-2002,"Southern Africa","Fonio",0,0,0
-2003,"Southern Africa","Fonio",0,0,0
-2004,"Southern Africa","Fonio",0,0,0
-2005,"Southern Africa","Fonio",0,0,0
-2006,"Southern Africa","Fonio",0,0,0
-2007,"Southern Africa","Fonio",0,0,0
-2008,"Southern Africa","Fonio",0,0,0
-2009,"Southern Africa","Fonio",0,0,0
-2010,"Southern Africa","Fonio",0,0,0
-2011,"Southern Africa","Fonio",0,0,0
-2012,"Southern Africa","Fonio",0,0,0
-2013,"Southern Africa","Fonio",0,0,0
-2014,"Southern Africa","Fonio",0,0,0
-2015,"Southern Africa","Fonio",0,0,0
-2016,"Southern Africa","Fonio",0,0,0
-2017,"Southern Africa","Fonio",0,0,0
-2018,"Southern Africa","Fonio",0,0,0
-2019,"Southern Africa","Fonio",0,0,0
-2020,"Southern Africa","Fonio",0,0,0
-2021,"Southern Africa","Fonio",0,0,0
-1961,"Western Africa","Fonio",307957,178483,0.579571173897655
-1962,"Western Africa","Fonio",265208,174556,0.658185273445748
-1963,"Western Africa","Fonio",281541,176885,0.62827438987572
-1964,"Western Africa","Fonio",285200,184645,0.64742286115007
-1965,"Western Africa","Fonio",286220,180870,0.631926490112501
-1966,"Western Africa","Fonio",284855,182563,0.640898000737217
-1967,"Western Africa","Fonio",290370,185815,0.639924923373627
-1968,"Western Africa","Fonio",292213,185600,0.635153124604313
-1969,"Western Africa","Fonio",275050,176200,0.640610798036721
-1970,"Western Africa","Fonio",257200,174490,0.678421461897356
-1971,"Western Africa","Fonio",220100,156600,0.711494775102226
-1972,"Western Africa","Fonio",229100,163050,0.711697948494107
-1973,"Western Africa","Fonio",229588,161592,0.703834695193129
-1974,"Western Africa","Fonio",216660,161480,0.745315240468937
-1975,"Western Africa","Fonio",212750,168125,0.790246768507638
-1976,"Western Africa","Fonio",212250,167225,0.787868080094228
-1977,"Western Africa","Fonio",206870,159685,0.771909895103205
-1978,"Western Africa","Fonio",204550,154129,0.753502811048643
-1979,"Western Africa","Fonio",179552,131581,0.732829486722509
-1980,"Western Africa","Fonio",205120,148667,0.724780616224649
-1981,"Western Africa","Fonio",222658,167556,0.752526295933674
-1982,"Western Africa","Fonio",197504,140758,0.712684300064809
-1983,"Western Africa","Fonio",208587,166632,0.798860906959686
-1984,"Western Africa","Fonio",228368,181184,0.793386113641141
-1985,"Western Africa","Fonio",209014,182381,0.872577913441205
-1986,"Western Africa","Fonio",207620,179570,0.864897408727483
-1987,"Western Africa","Fonio",216286,178315,0.824440786736081
-1988,"Western Africa","Fonio",229432,190970,0.832359914920325
-1989,"Western Africa","Fonio",240403,178866,0.744025656917759
-1990,"Western Africa","Fonio",273809,173885,0.635059475765954
-1991,"Western Africa","Fonio",299833,185582,0.618951216177005
-1992,"Western Africa","Fonio",296942,164514,0.554027385819453
-1993,"Western Africa","Fonio",314350,206916,0.6582344520439
-1994,"Western Africa","Fonio",331057,192264,0.580757996357123
-1995,"Western Africa","Fonio",329365,213958,0.649607578218694
-1996,"Western Africa","Fonio",329501,218267,0.662416806018798
-1997,"Western Africa","Fonio",337234,223016,0.661309357893925
-1998,"Western Africa","Fonio",337712,236238,0.699525039086559
-1999,"Western Africa","Fonio",365643,258138,0.70598370541758
-2000,"Western Africa","Fonio",380716,309957.55,0.814143744943738
-2001,"Western Africa","Fonio",401016,312664,0.779679613780996
-2002,"Western Africa","Fonio",417647,318391,0.762344755259825
-2003,"Western Africa","Fonio",419869,328270,0.781839097432771
-2004,"Western Africa","Fonio",428683,338413,0.789424819738595
-2005,"Western Africa","Fonio",481977,371117.37,0.769989792044019
-2006,"Western Africa","Fonio",459355,366858,0.798637219579628
-2007,"Western Africa","Fonio",416333,372624,0.895014327473441
-2008,"Western Africa","Fonio",452537,483327,1.06803863551489
-2009,"Western Africa","Fonio",506914,505183,0.996585219583598
-2010,"Western Africa","Fonio",553441,559874.51,1.01162456341326
-2011,"Western Africa","Fonio",603640,581748.8,0.963734676297131
-2012,"Western Africa","Fonio",712256,575721.02,0.808306311213946
-2013,"Western Africa","Fonio",717498,610353.1,0.850668712665401
-2014,"Western Africa","Fonio",796858,628606.12,0.788855881474491
-2015,"Western Africa","Fonio",886552,643926.43,0.726326746767251
-2016,"Western Africa","Fonio",884540,640111.45,0.723665916747688
-2017,"Western Africa","Fonio",887333,661875.33,0.745915377879556
-2018,"Western Africa","Fonio",893254,643287.01,0.720161353881427
-2019,"Western Africa","Fonio",866566,631759.99,0.729038515242924
-2020,"Western Africa","Fonio",880348,656967.54,0.746258911248733
-2021,"Western Africa","Fonio",893340,664428.79,0.743758020462534
-1961,"Northern America","Fonio",0,0,0
-1962,"Northern America","Fonio",0,0,0
-1963,"Northern America","Fonio",0,0,0
-1964,"Northern America","Fonio",0,0,0
-1965,"Northern America","Fonio",0,0,0
-1966,"Northern America","Fonio",0,0,0
-1967,"Northern America","Fonio",0,0,0
-1968,"Northern America","Fonio",0,0,0
-1969,"Northern America","Fonio",0,0,0
-1970,"Northern America","Fonio",0,0,0
-1971,"Northern America","Fonio",0,0,0
-1972,"Northern America","Fonio",0,0,0
-1973,"Northern America","Fonio",0,0,0
-1974,"Northern America","Fonio",0,0,0
-1975,"Northern America","Fonio",0,0,0
-1976,"Northern America","Fonio",0,0,0
-1977,"Northern America","Fonio",0,0,0
-1978,"Northern America","Fonio",0,0,0
-1979,"Northern America","Fonio",0,0,0
-1980,"Northern America","Fonio",0,0,0
-1981,"Northern America","Fonio",0,0,0
-1982,"Northern America","Fonio",0,0,0
-1983,"Northern America","Fonio",0,0,0
-1984,"Northern America","Fonio",0,0,0
-1985,"Northern America","Fonio",0,0,0
-1986,"Northern America","Fonio",0,0,0
-1987,"Northern America","Fonio",0,0,0
-1988,"Northern America","Fonio",0,0,0
-1989,"Northern America","Fonio",0,0,0
-1990,"Northern America","Fonio",0,0,0
-1991,"Northern America","Fonio",0,0,0
-1992,"Northern America","Fonio",0,0,0
-1993,"Northern America","Fonio",0,0,0
-1994,"Northern America","Fonio",0,0,0
-1995,"Northern America","Fonio",0,0,0
-1996,"Northern America","Fonio",0,0,0
-1997,"Northern America","Fonio",0,0,0
-1998,"Northern America","Fonio",0,0,0
-1999,"Northern America","Fonio",0,0,0
-2000,"Northern America","Fonio",0,0,0
-2001,"Northern America","Fonio",0,0,0
-2002,"Northern America","Fonio",0,0,0
-2003,"Northern America","Fonio",0,0,0
-2004,"Northern America","Fonio",0,0,0
-2005,"Northern America","Fonio",0,0,0
-2006,"Northern America","Fonio",0,0,0
-2007,"Northern America","Fonio",0,0,0
-2008,"Northern America","Fonio",0,0,0
-2009,"Northern America","Fonio",0,0,0
-2010,"Northern America","Fonio",0,0,0
-2011,"Northern America","Fonio",0,0,0
-2012,"Northern America","Fonio",0,0,0
-2013,"Northern America","Fonio",0,0,0
-2014,"Northern America","Fonio",0,0,0
-2015,"Northern America","Fonio",0,0,0
-2016,"Northern America","Fonio",0,0,0
-2017,"Northern America","Fonio",0,0,0
-2018,"Northern America","Fonio",0,0,0
-2019,"Northern America","Fonio",0,0,0
-2020,"Northern America","Fonio",0,0,0
-2021,"Northern America","Fonio",0,0,0
-1961,"Central America","Fonio",0,0,0
-1962,"Central America","Fonio",0,0,0
-1963,"Central America","Fonio",0,0,0
-1964,"Central America","Fonio",0,0,0
-1965,"Central America","Fonio",0,0,0
-1966,"Central America","Fonio",0,0,0
-1967,"Central America","Fonio",0,0,0
-1968,"Central America","Fonio",0,0,0
-1969,"Central America","Fonio",0,0,0
-1970,"Central America","Fonio",0,0,0
-1971,"Central America","Fonio",0,0,0
-1972,"Central America","Fonio",0,0,0
-1973,"Central America","Fonio",0,0,0
-1974,"Central America","Fonio",0,0,0
-1975,"Central America","Fonio",0,0,0
-1976,"Central America","Fonio",0,0,0
-1977,"Central America","Fonio",0,0,0
-1978,"Central America","Fonio",0,0,0
-1979,"Central America","Fonio",0,0,0
-1980,"Central America","Fonio",0,0,0
-1981,"Central America","Fonio",0,0,0
-1982,"Central America","Fonio",0,0,0
-1983,"Central America","Fonio",0,0,0
-1984,"Central America","Fonio",0,0,0
-1985,"Central America","Fonio",0,0,0
-1986,"Central America","Fonio",0,0,0
-1987,"Central America","Fonio",0,0,0
-1988,"Central America","Fonio",0,0,0
-1989,"Central America","Fonio",0,0,0
-1990,"Central America","Fonio",0,0,0
-1991,"Central America","Fonio",0,0,0
-1992,"Central America","Fonio",0,0,0
-1993,"Central America","Fonio",0,0,0
-1994,"Central America","Fonio",0,0,0
-1995,"Central America","Fonio",0,0,0
-1996,"Central America","Fonio",0,0,0
-1997,"Central America","Fonio",0,0,0
-1998,"Central America","Fonio",0,0,0
-1999,"Central America","Fonio",0,0,0
-2000,"Central America","Fonio",0,0,0
-2001,"Central America","Fonio",0,0,0
-2002,"Central America","Fonio",0,0,0
-2003,"Central America","Fonio",0,0,0
-2004,"Central America","Fonio",0,0,0
-2005,"Central America","Fonio",0,0,0
-2006,"Central America","Fonio",0,0,0
-2007,"Central America","Fonio",0,0,0
-2008,"Central America","Fonio",0,0,0
-2009,"Central America","Fonio",0,0,0
-2010,"Central America","Fonio",0,0,0
-2011,"Central America","Fonio",0,0,0
-2012,"Central America","Fonio",0,0,0
-2013,"Central America","Fonio",0,0,0
-2014,"Central America","Fonio",0,0,0
-2015,"Central America","Fonio",0,0,0
-2016,"Central America","Fonio",0,0,0
-2017,"Central America","Fonio",0,0,0
-2018,"Central America","Fonio",0,0,0
-2019,"Central America","Fonio",0,0,0
-2020,"Central America","Fonio",0,0,0
-2021,"Central America","Fonio",0,0,0
-1961,"Caribbean","Fonio",0,0,0
-1962,"Caribbean","Fonio",0,0,0
-1963,"Caribbean","Fonio",0,0,0
-1964,"Caribbean","Fonio",0,0,0
-1965,"Caribbean","Fonio",0,0,0
-1966,"Caribbean","Fonio",0,0,0
-1967,"Caribbean","Fonio",0,0,0
-1968,"Caribbean","Fonio",0,0,0
-1969,"Caribbean","Fonio",0,0,0
-1970,"Caribbean","Fonio",0,0,0
-1971,"Caribbean","Fonio",0,0,0
-1972,"Caribbean","Fonio",0,0,0
-1973,"Caribbean","Fonio",0,0,0
-1974,"Caribbean","Fonio",0,0,0
-1975,"Caribbean","Fonio",0,0,0
-1976,"Caribbean","Fonio",0,0,0
-1977,"Caribbean","Fonio",0,0,0
-1978,"Caribbean","Fonio",0,0,0
-1979,"Caribbean","Fonio",0,0,0
-1980,"Caribbean","Fonio",0,0,0
-1981,"Caribbean","Fonio",0,0,0
-1982,"Caribbean","Fonio",0,0,0
-1983,"Caribbean","Fonio",0,0,0
-1984,"Caribbean","Fonio",0,0,0
-1985,"Caribbean","Fonio",0,0,0
-1986,"Caribbean","Fonio",0,0,0
-1987,"Caribbean","Fonio",0,0,0
-1988,"Caribbean","Fonio",0,0,0
-1989,"Caribbean","Fonio",0,0,0
-1990,"Caribbean","Fonio",0,0,0
-1991,"Caribbean","Fonio",0,0,0
-1992,"Caribbean","Fonio",0,0,0
-1993,"Caribbean","Fonio",0,0,0
-1994,"Caribbean","Fonio",0,0,0
-1995,"Caribbean","Fonio",0,0,0
-1996,"Caribbean","Fonio",0,0,0
-1997,"Caribbean","Fonio",0,0,0
-1998,"Caribbean","Fonio",0,0,0
-1999,"Caribbean","Fonio",0,0,0
-2000,"Caribbean","Fonio",0,0,0
-2001,"Caribbean","Fonio",0,0,0
-2002,"Caribbean","Fonio",0,0,0
-2003,"Caribbean","Fonio",0,0,0
-2004,"Caribbean","Fonio",0,0,0
-2005,"Caribbean","Fonio",0,0,0
-2006,"Caribbean","Fonio",0,0,0
-2007,"Caribbean","Fonio",0,0,0
-2008,"Caribbean","Fonio",0,0,0
-2009,"Caribbean","Fonio",0,0,0
-2010,"Caribbean","Fonio",0,0,0
-2011,"Caribbean","Fonio",0,0,0
-2012,"Caribbean","Fonio",0,0,0
-2013,"Caribbean","Fonio",0,0,0
-2014,"Caribbean","Fonio",0,0,0
-2015,"Caribbean","Fonio",0,0,0
-2016,"Caribbean","Fonio",0,0,0
-2017,"Caribbean","Fonio",0,0,0
-2018,"Caribbean","Fonio",0,0,0
-2019,"Caribbean","Fonio",0,0,0
-2020,"Caribbean","Fonio",0,0,0
-2021,"Caribbean","Fonio",0,0,0
-1961,"South America","Fonio",0,0,0
-1962,"South America","Fonio",0,0,0
-1963,"South America","Fonio",0,0,0
-1964,"South America","Fonio",0,0,0
-1965,"South America","Fonio",0,0,0
-1966,"South America","Fonio",0,0,0
-1967,"South America","Fonio",0,0,0
-1968,"South America","Fonio",0,0,0
-1969,"South America","Fonio",0,0,0
-1970,"South America","Fonio",0,0,0
-1971,"South America","Fonio",0,0,0
-1972,"South America","Fonio",0,0,0
-1973,"South America","Fonio",0,0,0
-1974,"South America","Fonio",0,0,0
-1975,"South America","Fonio",0,0,0
-1976,"South America","Fonio",0,0,0
-1977,"South America","Fonio",0,0,0
-1978,"South America","Fonio",0,0,0
-1979,"South America","Fonio",0,0,0
-1980,"South America","Fonio",0,0,0
-1981,"South America","Fonio",0,0,0
-1982,"South America","Fonio",0,0,0
-1983,"South America","Fonio",0,0,0
-1984,"South America","Fonio",0,0,0
-1985,"South America","Fonio",0,0,0
-1986,"South America","Fonio",0,0,0
-1987,"South America","Fonio",0,0,0
-1988,"South America","Fonio",0,0,0
-1989,"South America","Fonio",0,0,0
-1990,"South America","Fonio",0,0,0
-1991,"South America","Fonio",0,0,0
-1992,"South America","Fonio",0,0,0
-1993,"South America","Fonio",0,0,0
-1994,"South America","Fonio",0,0,0
-1995,"South America","Fonio",0,0,0
-1996,"South America","Fonio",0,0,0
-1997,"South America","Fonio",0,0,0
-1998,"South America","Fonio",0,0,0
-1999,"South America","Fonio",0,0,0
-2000,"South America","Fonio",0,0,0
-2001,"South America","Fonio",0,0,0
-2002,"South America","Fonio",0,0,0
-2003,"South America","Fonio",0,0,0
-2004,"South America","Fonio",0,0,0
-2005,"South America","Fonio",0,0,0
-2006,"South America","Fonio",0,0,0
-2007,"South America","Fonio",0,0,0
-2008,"South America","Fonio",0,0,0
-2009,"South America","Fonio",0,0,0
-2010,"South America","Fonio",0,0,0
-2011,"South America","Fonio",0,0,0
-2012,"South America","Fonio",0,0,0
-2013,"South America","Fonio",0,0,0
-2014,"South America","Fonio",0,0,0
-2015,"South America","Fonio",0,0,0
-2016,"South America","Fonio",0,0,0
-2017,"South America","Fonio",0,0,0
-2018,"South America","Fonio",0,0,0
-2019,"South America","Fonio",0,0,0
-2020,"South America","Fonio",0,0,0
-2021,"South America","Fonio",0,0,0
-1961,"Central Asia","Fonio",0,0,0
-1962,"Central Asia","Fonio",0,0,0
-1963,"Central Asia","Fonio",0,0,0
-1964,"Central Asia","Fonio",0,0,0
-1965,"Central Asia","Fonio",0,0,0
-1966,"Central Asia","Fonio",0,0,0
-1967,"Central Asia","Fonio",0,0,0
-1968,"Central Asia","Fonio",0,0,0
-1969,"Central Asia","Fonio",0,0,0
-1970,"Central Asia","Fonio",0,0,0
-1971,"Central Asia","Fonio",0,0,0
-1972,"Central Asia","Fonio",0,0,0
-1973,"Central Asia","Fonio",0,0,0
-1974,"Central Asia","Fonio",0,0,0
-1975,"Central Asia","Fonio",0,0,0
-1976,"Central Asia","Fonio",0,0,0
-1977,"Central Asia","Fonio",0,0,0
-1978,"Central Asia","Fonio",0,0,0
-1979,"Central Asia","Fonio",0,0,0
-1980,"Central Asia","Fonio",0,0,0
-1981,"Central Asia","Fonio",0,0,0
-1982,"Central Asia","Fonio",0,0,0
-1983,"Central Asia","Fonio",0,0,0
-1984,"Central Asia","Fonio",0,0,0
-1985,"Central Asia","Fonio",0,0,0
-1986,"Central Asia","Fonio",0,0,0
-1987,"Central Asia","Fonio",0,0,0
-1988,"Central Asia","Fonio",0,0,0
-1989,"Central Asia","Fonio",0,0,0
-1990,"Central Asia","Fonio",0,0,0
-1991,"Central Asia","Fonio",0,0,0
-1992,"Central Asia","Fonio",0,0,0
-1993,"Central Asia","Fonio",0,0,0
-1994,"Central Asia","Fonio",0,0,0
-1995,"Central Asia","Fonio",0,0,0
-1996,"Central Asia","Fonio",0,0,0
-1997,"Central Asia","Fonio",0,0,0
-1998,"Central Asia","Fonio",0,0,0
-1999,"Central Asia","Fonio",0,0,0
-2000,"Central Asia","Fonio",0,0,0
-2001,"Central Asia","Fonio",0,0,0
-2002,"Central Asia","Fonio",0,0,0
-2003,"Central Asia","Fonio",0,0,0
-2004,"Central Asia","Fonio",0,0,0
-2005,"Central Asia","Fonio",0,0,0
-2006,"Central Asia","Fonio",0,0,0
-2007,"Central Asia","Fonio",0,0,0
-2008,"Central Asia","Fonio",0,0,0
-2009,"Central Asia","Fonio",0,0,0
-2010,"Central Asia","Fonio",0,0,0
-2011,"Central Asia","Fonio",0,0,0
-2012,"Central Asia","Fonio",0,0,0
-2013,"Central Asia","Fonio",0,0,0
-2014,"Central Asia","Fonio",0,0,0
-2015,"Central Asia","Fonio",0,0,0
-2016,"Central Asia","Fonio",0,0,0
-2017,"Central Asia","Fonio",0,0,0
-2018,"Central Asia","Fonio",0,0,0
-2019,"Central Asia","Fonio",0,0,0
-2020,"Central Asia","Fonio",0,0,0
-2021,"Central Asia","Fonio",0,0,0
-1961,"Eastern Asia","Fonio",0,0,0
-1962,"Eastern Asia","Fonio",0,0,0
-1963,"Eastern Asia","Fonio",0,0,0
-1964,"Eastern Asia","Fonio",0,0,0
-1965,"Eastern Asia","Fonio",0,0,0
-1966,"Eastern Asia","Fonio",0,0,0
-1967,"Eastern Asia","Fonio",0,0,0
-1968,"Eastern Asia","Fonio",0,0,0
-1969,"Eastern Asia","Fonio",0,0,0
-1970,"Eastern Asia","Fonio",0,0,0
-1971,"Eastern Asia","Fonio",0,0,0
-1972,"Eastern Asia","Fonio",0,0,0
-1973,"Eastern Asia","Fonio",0,0,0
-1974,"Eastern Asia","Fonio",0,0,0
-1975,"Eastern Asia","Fonio",0,0,0
-1976,"Eastern Asia","Fonio",0,0,0
-1977,"Eastern Asia","Fonio",0,0,0
-1978,"Eastern Asia","Fonio",0,0,0
-1979,"Eastern Asia","Fonio",0,0,0
-1980,"Eastern Asia","Fonio",0,0,0
-1981,"Eastern Asia","Fonio",0,0,0
-1982,"Eastern Asia","Fonio",0,0,0
-1983,"Eastern Asia","Fonio",0,0,0
-1984,"Eastern Asia","Fonio",0,0,0
-1985,"Eastern Asia","Fonio",0,0,0
-1986,"Eastern Asia","Fonio",0,0,0
-1987,"Eastern Asia","Fonio",0,0,0
-1988,"Eastern Asia","Fonio",0,0,0
-1989,"Eastern Asia","Fonio",0,0,0
-1990,"Eastern Asia","Fonio",0,0,0
-1991,"Eastern Asia","Fonio",0,0,0
-1992,"Eastern Asia","Fonio",0,0,0
-1993,"Eastern Asia","Fonio",0,0,0
-1994,"Eastern Asia","Fonio",0,0,0
-1995,"Eastern Asia","Fonio",0,0,0
-1996,"Eastern Asia","Fonio",0,0,0
-1997,"Eastern Asia","Fonio",0,0,0
-1998,"Eastern Asia","Fonio",0,0,0
-1999,"Eastern Asia","Fonio",0,0,0
-2000,"Eastern Asia","Fonio",0,0,0
-2001,"Eastern Asia","Fonio",0,0,0
-2002,"Eastern Asia","Fonio",0,0,0
-2003,"Eastern Asia","Fonio",0,0,0
-2004,"Eastern Asia","Fonio",0,0,0
-2005,"Eastern Asia","Fonio",0,0,0
-2006,"Eastern Asia","Fonio",0,0,0
-2007,"Eastern Asia","Fonio",0,0,0
-2008,"Eastern Asia","Fonio",0,0,0
-2009,"Eastern Asia","Fonio",0,0,0
-2010,"Eastern Asia","Fonio",0,0,0
-2011,"Eastern Asia","Fonio",0,0,0
-2012,"Eastern Asia","Fonio",0,0,0
-2013,"Eastern Asia","Fonio",0,0,0
-2014,"Eastern Asia","Fonio",0,0,0
-2015,"Eastern Asia","Fonio",0,0,0
-2016,"Eastern Asia","Fonio",0,0,0
-2017,"Eastern Asia","Fonio",0,0,0
-2018,"Eastern Asia","Fonio",0,0,0
-2019,"Eastern Asia","Fonio",0,0,0
-2020,"Eastern Asia","Fonio",0,0,0
-2021,"Eastern Asia","Fonio",0,0,0
-1961,"South-eastern Asia","Fonio",0,0,0
-1962,"South-eastern Asia","Fonio",0,0,0
-1963,"South-eastern Asia","Fonio",0,0,0
-1964,"South-eastern Asia","Fonio",0,0,0
-1965,"South-eastern Asia","Fonio",0,0,0
-1966,"South-eastern Asia","Fonio",0,0,0
-1967,"South-eastern Asia","Fonio",0,0,0
-1968,"South-eastern Asia","Fonio",0,0,0
-1969,"South-eastern Asia","Fonio",0,0,0
-1970,"South-eastern Asia","Fonio",0,0,0
-1971,"South-eastern Asia","Fonio",0,0,0
-1972,"South-eastern Asia","Fonio",0,0,0
-1973,"South-eastern Asia","Fonio",0,0,0
-1974,"South-eastern Asia","Fonio",0,0,0
-1975,"South-eastern Asia","Fonio",0,0,0
-1976,"South-eastern Asia","Fonio",0,0,0
-1977,"South-eastern Asia","Fonio",0,0,0
-1978,"South-eastern Asia","Fonio",0,0,0
-1979,"South-eastern Asia","Fonio",0,0,0
-1980,"South-eastern Asia","Fonio",0,0,0
-1981,"South-eastern Asia","Fonio",0,0,0
-1982,"South-eastern Asia","Fonio",0,0,0
-1983,"South-eastern Asia","Fonio",0,0,0
-1984,"South-eastern Asia","Fonio",0,0,0
-1985,"South-eastern Asia","Fonio",0,0,0
-1986,"South-eastern Asia","Fonio",0,0,0
-1987,"South-eastern Asia","Fonio",0,0,0
-1988,"South-eastern Asia","Fonio",0,0,0
-1989,"South-eastern Asia","Fonio",0,0,0
-1990,"South-eastern Asia","Fonio",0,0,0
-1991,"South-eastern Asia","Fonio",0,0,0
-1992,"South-eastern Asia","Fonio",0,0,0
-1993,"South-eastern Asia","Fonio",0,0,0
-1994,"South-eastern Asia","Fonio",0,0,0
-1995,"South-eastern Asia","Fonio",0,0,0
-1996,"South-eastern Asia","Fonio",0,0,0
-1997,"South-eastern Asia","Fonio",0,0,0
-1998,"South-eastern Asia","Fonio",0,0,0
-1999,"South-eastern Asia","Fonio",0,0,0
-2000,"South-eastern Asia","Fonio",0,0,0
-2001,"South-eastern Asia","Fonio",0,0,0
-2002,"South-eastern Asia","Fonio",0,0,0
-2003,"South-eastern Asia","Fonio",0,0,0
-2004,"South-eastern Asia","Fonio",0,0,0
-2005,"South-eastern Asia","Fonio",0,0,0
-2006,"South-eastern Asia","Fonio",0,0,0
-2007,"South-eastern Asia","Fonio",0,0,0
-2008,"South-eastern Asia","Fonio",0,0,0
-2009,"South-eastern Asia","Fonio",0,0,0
-2010,"South-eastern Asia","Fonio",0,0,0
-2011,"South-eastern Asia","Fonio",0,0,0
-2012,"South-eastern Asia","Fonio",0,0,0
-2013,"South-eastern Asia","Fonio",0,0,0
-2014,"South-eastern Asia","Fonio",0,0,0
-2015,"South-eastern Asia","Fonio",0,0,0
-2016,"South-eastern Asia","Fonio",0,0,0
-2017,"South-eastern Asia","Fonio",0,0,0
-2018,"South-eastern Asia","Fonio",0,0,0
-2019,"South-eastern Asia","Fonio",0,0,0
-2020,"South-eastern Asia","Fonio",0,0,0
-2021,"South-eastern Asia","Fonio",0,0,0
-1961,"Southern Asia","Fonio",0,0,0
-1962,"Southern Asia","Fonio",0,0,0
-1963,"Southern Asia","Fonio",0,0,0
-1964,"Southern Asia","Fonio",0,0,0
-1965,"Southern Asia","Fonio",0,0,0
-1966,"Southern Asia","Fonio",0,0,0
-1967,"Southern Asia","Fonio",0,0,0
-1968,"Southern Asia","Fonio",0,0,0
-1969,"Southern Asia","Fonio",0,0,0
-1970,"Southern Asia","Fonio",0,0,0
-1971,"Southern Asia","Fonio",0,0,0
-1972,"Southern Asia","Fonio",0,0,0
-1973,"Southern Asia","Fonio",0,0,0
-1974,"Southern Asia","Fonio",0,0,0
-1975,"Southern Asia","Fonio",0,0,0
-1976,"Southern Asia","Fonio",0,0,0
-1977,"Southern Asia","Fonio",0,0,0
-1978,"Southern Asia","Fonio",0,0,0
-1979,"Southern Asia","Fonio",0,0,0
-1980,"Southern Asia","Fonio",0,0,0
-1981,"Southern Asia","Fonio",0,0,0
-1982,"Southern Asia","Fonio",0,0,0
-1983,"Southern Asia","Fonio",0,0,0
-1984,"Southern Asia","Fonio",0,0,0
-1985,"Southern Asia","Fonio",0,0,0
-1986,"Southern Asia","Fonio",0,0,0
-1987,"Southern Asia","Fonio",0,0,0
-1988,"Southern Asia","Fonio",0,0,0
-1989,"Southern Asia","Fonio",0,0,0
-1990,"Southern Asia","Fonio",0,0,0
-1991,"Southern Asia","Fonio",0,0,0
-1992,"Southern Asia","Fonio",0,0,0
-1993,"Southern Asia","Fonio",0,0,0
-1994,"Southern Asia","Fonio",0,0,0
-1995,"Southern Asia","Fonio",0,0,0
-1996,"Southern Asia","Fonio",0,0,0
-1997,"Southern Asia","Fonio",0,0,0
-1998,"Southern Asia","Fonio",0,0,0
-1999,"Southern Asia","Fonio",0,0,0
-2000,"Southern Asia","Fonio",0,0,0
-2001,"Southern Asia","Fonio",0,0,0
-2002,"Southern Asia","Fonio",0,0,0
-2003,"Southern Asia","Fonio",0,0,0
-2004,"Southern Asia","Fonio",0,0,0
-2005,"Southern Asia","Fonio",0,0,0
-2006,"Southern Asia","Fonio",0,0,0
-2007,"Southern Asia","Fonio",0,0,0
-2008,"Southern Asia","Fonio",0,0,0
-2009,"Southern Asia","Fonio",0,0,0
-2010,"Southern Asia","Fonio",0,0,0
-2011,"Southern Asia","Fonio",0,0,0
-2012,"Southern Asia","Fonio",0,0,0
-2013,"Southern Asia","Fonio",0,0,0
-2014,"Southern Asia","Fonio",0,0,0
-2015,"Southern Asia","Fonio",0,0,0
-2016,"Southern Asia","Fonio",0,0,0
-2017,"Southern Asia","Fonio",0,0,0
-2018,"Southern Asia","Fonio",0,0,0
-2019,"Southern Asia","Fonio",0,0,0
-2020,"Southern Asia","Fonio",0,0,0
-2021,"Southern Asia","Fonio",0,0,0
-1961,"Western Asia","Fonio",0,0,0
-1962,"Western Asia","Fonio",0,0,0
-1963,"Western Asia","Fonio",0,0,0
-1964,"Western Asia","Fonio",0,0,0
-1965,"Western Asia","Fonio",0,0,0
-1966,"Western Asia","Fonio",0,0,0
-1967,"Western Asia","Fonio",0,0,0
-1968,"Western Asia","Fonio",0,0,0
-1969,"Western Asia","Fonio",0,0,0
-1970,"Western Asia","Fonio",0,0,0
-1971,"Western Asia","Fonio",0,0,0
-1972,"Western Asia","Fonio",0,0,0
-1973,"Western Asia","Fonio",0,0,0
-1974,"Western Asia","Fonio",0,0,0
-1975,"Western Asia","Fonio",0,0,0
-1976,"Western Asia","Fonio",0,0,0
-1977,"Western Asia","Fonio",0,0,0
-1978,"Western Asia","Fonio",0,0,0
-1979,"Western Asia","Fonio",0,0,0
-1980,"Western Asia","Fonio",0,0,0
-1981,"Western Asia","Fonio",0,0,0
-1982,"Western Asia","Fonio",0,0,0
-1983,"Western Asia","Fonio",0,0,0
-1984,"Western Asia","Fonio",0,0,0
-1985,"Western Asia","Fonio",0,0,0
-1986,"Western Asia","Fonio",0,0,0
-1987,"Western Asia","Fonio",0,0,0
-1988,"Western Asia","Fonio",0,0,0
-1989,"Western Asia","Fonio",0,0,0
-1990,"Western Asia","Fonio",0,0,0
-1991,"Western Asia","Fonio",0,0,0
-1992,"Western Asia","Fonio",0,0,0
-1993,"Western Asia","Fonio",0,0,0
-1994,"Western Asia","Fonio",0,0,0
-1995,"Western Asia","Fonio",0,0,0
-1996,"Western Asia","Fonio",0,0,0
-1997,"Western Asia","Fonio",0,0,0
-1998,"Western Asia","Fonio",0,0,0
-1999,"Western Asia","Fonio",0,0,0
-2000,"Western Asia","Fonio",0,0,0
-2001,"Western Asia","Fonio",0,0,0
-2002,"Western Asia","Fonio",0,0,0
-2003,"Western Asia","Fonio",0,0,0
-2004,"Western Asia","Fonio",0,0,0
-2005,"Western Asia","Fonio",0,0,0
-2006,"Western Asia","Fonio",0,0,0
-2007,"Western Asia","Fonio",0,0,0
-2008,"Western Asia","Fonio",0,0,0
-2009,"Western Asia","Fonio",0,0,0
-2010,"Western Asia","Fonio",0,0,0
-2011,"Western Asia","Fonio",0,0,0
-2012,"Western Asia","Fonio",0,0,0
-2013,"Western Asia","Fonio",0,0,0
-2014,"Western Asia","Fonio",0,0,0
-2015,"Western Asia","Fonio",0,0,0
-2016,"Western Asia","Fonio",0,0,0
-2017,"Western Asia","Fonio",0,0,0
-2018,"Western Asia","Fonio",0,0,0
-2019,"Western Asia","Fonio",0,0,0
-2020,"Western Asia","Fonio",0,0,0
-2021,"Western Asia","Fonio",0,0,0
-1961,"Europe","Fonio",0,0,0
-1962,"Europe","Fonio",0,0,0
-1963,"Europe","Fonio",0,0,0
-1964,"Europe","Fonio",0,0,0
-1965,"Europe","Fonio",0,0,0
-1966,"Europe","Fonio",0,0,0
-1967,"Europe","Fonio",0,0,0
-1968,"Europe","Fonio",0,0,0
-1969,"Europe","Fonio",0,0,0
-1970,"Europe","Fonio",0,0,0
-1971,"Europe","Fonio",0,0,0
-1972,"Europe","Fonio",0,0,0
-1973,"Europe","Fonio",0,0,0
-1974,"Europe","Fonio",0,0,0
-1975,"Europe","Fonio",0,0,0
-1976,"Europe","Fonio",0,0,0
-1977,"Europe","Fonio",0,0,0
-1978,"Europe","Fonio",0,0,0
-1979,"Europe","Fonio",0,0,0
-1980,"Europe","Fonio",0,0,0
-1981,"Europe","Fonio",0,0,0
-1982,"Europe","Fonio",0,0,0
-1983,"Europe","Fonio",0,0,0
-1984,"Europe","Fonio",0,0,0
-1985,"Europe","Fonio",0,0,0
-1986,"Europe","Fonio",0,0,0
-1987,"Europe","Fonio",0,0,0
-1988,"Europe","Fonio",0,0,0
-1989,"Europe","Fonio",0,0,0
-1990,"Europe","Fonio",0,0,0
-1991,"Europe","Fonio",0,0,0
-1992,"Europe","Fonio",0,0,0
-1993,"Europe","Fonio",0,0,0
-1994,"Europe","Fonio",0,0,0
-1995,"Europe","Fonio",0,0,0
-1996,"Europe","Fonio",0,0,0
-1997,"Europe","Fonio",0,0,0
-1998,"Europe","Fonio",0,0,0
-1999,"Europe","Fonio",0,0,0
-2000,"Europe","Fonio",0,0,0
-2001,"Europe","Fonio",0,0,0
-2002,"Europe","Fonio",0,0,0
-2003,"Europe","Fonio",0,0,0
-2004,"Europe","Fonio",0,0,0
-2005,"Europe","Fonio",0,0,0
-2006,"Europe","Fonio",0,0,0
-2007,"Europe","Fonio",0,0,0
-2008,"Europe","Fonio",0,0,0
-2009,"Europe","Fonio",0,0,0
-2010,"Europe","Fonio",0,0,0
-2011,"Europe","Fonio",0,0,0
-2012,"Europe","Fonio",0,0,0
-2013,"Europe","Fonio",0,0,0
-2014,"Europe","Fonio",0,0,0
-2015,"Europe","Fonio",0,0,0
-2016,"Europe","Fonio",0,0,0
-2017,"Europe","Fonio",0,0,0
-2018,"Europe","Fonio",0,0,0
-2019,"Europe","Fonio",0,0,0
-2020,"Europe","Fonio",0,0,0
-2021,"Europe","Fonio",0,0,0

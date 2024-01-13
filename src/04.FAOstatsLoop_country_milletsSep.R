@@ -18,7 +18,7 @@ library(ggplot2)
 ## The csv file used is: "Production_Crops_Livestock_E_All_Data_NOFLAG.csv". Website notes last update: March 24, 2023. Beware that some of the years are imputed and can be inaccurate (such as aphid/sorghum).
 
 # Edit path to file!!
-rawStatsPath <- "~/Desktop/FAO_Stats2023/01_Data/Production_Crops_Livestock_E_All_Data/Production_Crops_Livestock_E_All_Data_NOFLAG.csv"
+rawStatsPath <- "~/Desktop/Genomics-CIWA/raw_data/Production_Crops_Livestock_E_All_Data_NOFLAG.csv"
 rawStats <- data.table::fread(rawStatsPath)
 
 # Replace "Ethiopia PDR" with "Ethiopia" so all data can be combined under Ethiopia across all years
@@ -46,14 +46,14 @@ for (country in countryList$Area) {
     dplyr::filter(Area == country)
   
   milletArea <- stats_area |>
-    dplyr::filter(Item == "Millet" & Element == "Area harvested") |>
+    dplyr::filter(Item %in% c("Millet", "Fonio") & Element == "Area harvested") |>
     dplyr::summarise_at(vars(10:70), sum, na.rm = TRUE) |>
     t() |>
     as.data.frame() |>
     tibble::rownames_to_column(var = "Year")
 
   milletProd <- stats_area |>
-    dplyr::filter(Item == "Millet" & Element == "Production") |>
+    dplyr::filter(Item %in% c("Millet", "Fonio") & Element == "Production") |>
     summarise_at(vars(10:70), sum, na.rm = TRUE) |>
     t() |>
     as.data.frame() |>
@@ -103,41 +103,8 @@ df_sorghum <- left_join(df_sorghumArea, df_sorghumProd, by = c("Year", "Region")
   dplyr::rename(Area_ha = V1.x, Prod_t = V1.y) |>
   mutate(Crop = "Cereals, primary")
 
-## 3. Fonio
-## Initialize data frames
-df_fonioArea <- data.frame()
-df_fonioProd <- data.frame()
-
-## Run loop
-for (country in countryList$Area) {
-  stats_area <- rawStats |> 
-    dplyr::filter(`Area` == country) 
-
-  fonioArea <- stats_area |> 
-    dplyr::filter(Item == "Fonio" & Element == "Area harvested") |>
-    dplyr::summarise_at(vars(10:70), sum, na.rm = TRUE) |>
-    t() |>
-    as.data.frame() |>
-    tibble::rownames_to_column(var = "Year")
-  
-  fonioProd <- stats_area |> 
-    dplyr::filter(Item == "Fonio" & Element == "Production") |>
-    dplyr::summarise_at(vars(10:70), sum, na.rm = TRUE) |>
-    t() |>
-    as.data.frame() |>
-    tibble::rownames_to_column(var = "Year")  
-
-  fonioArea$Region <- fonioProd$Region <- country
-  
-  df_fonioArea <- bind_rows(df_fonioArea, fonioArea)
-  df_fonioProd <- bind_rows(df_fonioProd, fonioProd) 
-}
-df_fonio <- left_join(df_fonioArea, df_fonioProd, by = c("Year", "Region")) |> 
-  dplyr::rename(Area_ha = V1.x, Prod_t = V1.y) |>
-  dplyr::mutate(Crop = "Cereals, secondary")
-
 # Join crop specific data frames together
-countryCrops <- rbind(df_millet, df_sorghum, df_fonio)
+countryCrops <- rbind(df_millet, df_sorghum)
 
 # Convert year to integer
 countryCrops$Year <- gsub("Y", "", countryCrops$Year) |> as.integer()
@@ -150,7 +117,7 @@ countryCrops <- countryCrops |>
 
 # Write files to csv. 
 # Edit path to write file!!
-write.csv(countryCrops, "~/Desktop/FAO_Stats2023/03_Output/12.FAO_countries_AAWY_2023_millets_sep.csv", row.names = FALSE)
+write.csv(countryCrops, "~/Desktop/Genomics-CIWA/datasets/04.FAO_Country_MilletsSep_AAWY_2023.csv", row.names = FALSE)
 
 # Visualize (example)
 # Edit paths where pdfs should be saved, or comment out if you don't want them saved.
