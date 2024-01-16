@@ -19,7 +19,7 @@ library(ggplot2)
 ## The csv file used is:  "Production_Crops_Livestock_E_All_Data_NOFLAG.csv". Website notes last update: March 24, 2023. Beware that some of the years are imputed and can be inaccurate (such as aphid/sorghum).
 
 # Edit path to file
-rawStatsPath <- "~/Desktop/Genomics-CIWA/raw_data/Production_Crops_Livestock_E_All_Data_NOFLAG.csv"
+rawStatsPath <- "~/Desktop/Genomics-CIWA/raw_data/Production_Crops_Livestock_E_All_Data_NOFLAG_2022.csv"
 rawStats <- data.table::fread(rawStatsPath)
 
 # Replace Ethiopia PDR with Ethiopia so all data can be combined under Ethiopia across all years
@@ -49,14 +49,14 @@ for (region in list) {
   
   milletArea <- stats_area |>
     dplyr::filter(Item %in% c("Millet", "Fonio") & Element == "Area harvested") |>
-    dplyr::summarise_at(vars(10:70), sum, na.rm = TRUE) |>
+    dplyr::summarise_at(vars(10:71), sum, na.rm = TRUE) |>
     t() |>
     as.data.frame() |>
     tibble::rownames_to_column(var = "Year")
   
   milletProd <- stats_area |>
     dplyr::filter(Item %in% c("Millet", "Fonio") & Element == "Production") |>
-    summarise_at(vars(10:70), sum, na.rm = TRUE) |>
+    summarise_at(vars(10:71), sum, na.rm = TRUE) |>
     t() |>
     as.data.frame() |>
     tibble::rownames_to_column(var = "Year")
@@ -83,14 +83,14 @@ for (region in list) {
   
   sorghumArea <- stats_area |> 
     dplyr::filter(Item == "Sorghum" & Element == "Area harvested") |>
-    dplyr::summarise_at(vars(10:70), sum, na.rm = TRUE) |>
+    dplyr::summarise_at(vars(10:71), sum, na.rm = TRUE) |>
     t() |>
     as.data.frame() |>
     tibble::rownames_to_column(var = "Year")
   
   sorghumProd <- stats_area |> 
     dplyr::filter(Item == "Sorghum" & Element == "Production") |>
-    dplyr::summarise_at(vars(10:70), sum, na.rm = TRUE) |>
+    dplyr::summarise_at(vars(10:71), sum, na.rm = TRUE) |>
     t() |>
     as.data.frame() |>
     tibble::rownames_to_column(var = "Year")
@@ -147,14 +147,11 @@ f1 <- regionCrops |> filter(`Crop` == "Millet") |> filter(`Region` == "Western A
   scale_x_continuous(breaks = seq(min(regionCrops$Year), max(regionCrops$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.2, .05)))
 f1
-pdf("~/Desktop/FAO_Stats2023/03_Output/12.faoRegion_AAWY_milletSep.pdf")
-print(f1)
-dev.off()
 
 ### Area
 f2 <- regionCrops |> filter(`Crop` == "Millet") |> filter(`Region` == "Western Africa" | `Region` == "Eastern Africa" | `Region` == "Central America" | `Region` == "South America" | `Region` == "Southern Asia") |> 
   ggplot(aes(x = Year, y = Area_ha, color = Region)) +
-  geom_line(size = 0.5) +
+  geom_line(linewidth = 0.5) +
   scale_colour_manual(values=cbPalette) +
   labs(title = "Area harvested for millet by region",
        x = "Year",
@@ -167,9 +164,6 @@ f2 <- regionCrops |> filter(`Crop` == "Millet") |> filter(`Region` == "Western A
   scale_x_continuous(breaks = seq(min(regionCrops$Year), max(regionCrops$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.15, .05)), labels = scales::label_number(scale_cut = scales::cut_long_scale(space = FALSE)))
 f2
-pdf("~/Desktop/FAO_Stats2023/03_Output/12.faoRegion_area_milletSep.pdf")
-print(f2)
-dev.off()
 
 ### Production
 f3 <- regionCrops |> filter(`Crop` == "Millet") |> filter(`Region` == "Western Africa" | `Region` == "Eastern Africa" | `Region` == "Central America" | `Region` == "South America" | `Region` == "Southern Asia") |> 
@@ -187,10 +181,6 @@ f3 <- regionCrops |> filter(`Crop` == "Millet") |> filter(`Region` == "Western A
   scale_x_continuous(breaks = seq(min(regionCrops$Year), max(regionCrops$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.15, .05)), labels = scales::label_number(scale_cut = scales::cut_long_scale(space = FALSE)))
 f3
-pdf("~/Desktop/FAO_Stats2023/03_Output/05.faoRegion_production_milletSep.pdf")
-print(f3)
-dev.off()
-
 
 ## Sorghum
 ### AAWY
@@ -210,14 +200,11 @@ f4 <- regionCrops |> filter(`Crop` == "Sorghum") |> filter(`Region` == "Western 
   scale_x_continuous(breaks = seq(min(regionCrops$Year), max(regionCrops$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.2, .05)))
 f4
-pdf("~/Desktop/FAO_Stats2023/03_Output/12.faoRegion_AAWY_sorghum.pdf")
-print(f4)
-dev.off()
 
 ### Area
 f5 <- regionCrops |> filter(`Crop` == "Sorghum") |> filter(`Region` == "Western Africa" | `Region` == "Eastern Africa" | `Region` == "Central America" | `Region` == "South America" | `Region` == "Southern Asia") |> 
   ggplot(aes(x = Year, y = Area_ha, color = Region)) +
-  geom_line(size = 0.5) +
+  geom_line(linewidth = 0.5) +
   scale_colour_manual(values=cbPalette) +
   labs(title = "Area harvested for sorghum by region",
        x = "Year",
@@ -230,9 +217,6 @@ f5 <- regionCrops |> filter(`Crop` == "Sorghum") |> filter(`Region` == "Western 
   scale_x_continuous(breaks = seq(min(regionCrops$Year), max(regionCrops$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.15, .05)), labels = scales::label_number(scale_cut = scales::cut_long_scale(space = FALSE)))
 f5
-pdf("~/Desktop/FAO_Stats2023/03_Output/12.faoRegion_area_sorghum.pdf")
-print(f5)
-dev.off()
 
 ### Production
 f6 <- regionCrops |> filter(`Crop` == "Sorghum") |> filter(`Region` == "Western Africa" | `Region` == "Eastern Africa" | `Region` == "Central America" | `Region` == "South America" | `Region` == "Southern Asia") |> 
@@ -250,9 +234,6 @@ f6 <- regionCrops |> filter(`Crop` == "Sorghum") |> filter(`Region` == "Western 
   scale_x_continuous(breaks = seq(min(regionCrops$Year), max(regionCrops$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.15, .05)), labels = scales::label_number(scale_cut = scales::cut_long_scale(space = FALSE)))
 f6
-pdf("~/Desktop/FAO_Stats2023/03_Output/12.faoRegion_production_sorghum.pdf")
-print(f6)
-dev.off()
 
 # Look at different regions
 ### Production
@@ -273,9 +254,6 @@ f7 <- regionCrops |>
   scale_x_continuous(breaks = seq(min(regionCrops$Year), max(regionCrops$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.15, .05)), labels = scales::label_number(scale_cut = scales::cut_long_scale(space = FALSE)))
 f7
-pdf("~/Desktop/FAO_Stats2023/03_Output/12.faoRegion_production_milletSep_asia.pdf")
-print(f7)
-dev.off()
 
 ## Sorghum
 f8 <- regionCrops |> 
@@ -294,6 +272,3 @@ f8 <- regionCrops |>
   scale_x_continuous(breaks = seq(min(regionCrops$Year), max(regionCrops$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.15, .05)), labels = scales::label_number(scale_cut = scales::cut_long_scale(space = FALSE)))
 f8
-pdf("~/Desktop/FAO_Stats2023/03_Output/12.faoRegion_production_sorghum_asia.pdf")
-print(f8)
-dev.off()
