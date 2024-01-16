@@ -101,7 +101,7 @@ for (country in countryList$Area) {
 
 df_sorghum <- left_join(df_sorghumArea, df_sorghumProd, by = c("Year", "Region")) |>
   dplyr::rename(Area_ha = V1.x, Prod_t = V1.y) |>
-  mutate(Crop = "Cereals, primary")
+  mutate(Crop = "Sorghum")
 
 # Join crop specific data frames together
 countryCrops <- rbind(df_millet, df_sorghum)
