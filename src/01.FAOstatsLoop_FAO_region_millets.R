@@ -19,7 +19,7 @@ library(ggplot2)
 ## The csv file used is:  "Production_Crops_Livestock_E_All_Data_NOFLAG.csv". Website notes last update: March 24, 2023. Beware that some of the years are imputed and can be inaccurate (such as aphid/sorghum).
 
 # Edit path to file
-rawStatsPath <- "~/Desktop/Genomics-CIWA/raw_data/Production_Crops_Livestock_E_All_Data_NOFLAG.csv"
+rawStatsPath <- "~/Desktop/Genomics-CIWA/raw_data/Production_Crops_Livestock_E_All_Data_NOFLAG_2022.csv"
 rawStats <- data.table::fread(rawStatsPath)
 
 # Replace Ethiopia PDR with Ethiopia so all data can be combined under Ethiopia across all years
@@ -49,14 +49,14 @@ for (region in list) {
   
   milletsArea <- stats_area |>
     dplyr::filter(Item %in% c("Millet", "Sorghum", "Fonio") & Element == "Area harvested") |>
-    dplyr::summarise_at(vars(10:70), sum, na.rm = TRUE) |>
+    dplyr::summarise_at(vars(10:71), sum, na.rm = TRUE) |>
     t() |>
     as.data.frame() |>
     tibble::rownames_to_column(var = "Year")
   
   milletsProd <- stats_area |>
     dplyr::filter(Item %in% c("Millet", "Sorghum", "Fonio") & Element == "Production") |>
-    summarise_at(vars(10:70), sum, na.rm = TRUE) |>
+    summarise_at(vars(10:71), sum, na.rm = TRUE) |>
     t() |>
     as.data.frame() |>
     tibble::rownames_to_column(var = "Year")
@@ -87,7 +87,6 @@ write.csv(df_millets, "~/Desktop/Genomics-CIWA/datasets/01.FAO_Region_MilletsAAW
 
 cbPalette <- c("#999999", "#E69F00", "#56B4E9", "#009E73", "#F0E442", "#0072B2", "#D55E00", "#CC79A7")
 
-
 ## Millets
 ### AAWY
 f1 <- df_millets |> filter(`Crop` == "Millets") |> filter(`Region` == "Western Africa" | `Region` == "Eastern Africa" | `Region` == "Central America" | `Region` == "South America" | `Region` == "Southern Asia") |> 
@@ -106,14 +105,11 @@ f1 <- df_millets |> filter(`Crop` == "Millets") |> filter(`Region` == "Western A
   scale_x_continuous(breaks = seq(min(df_millets$Year), max(df_millets$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.2, .05)))
 f1
-pdf("~/Desktop/FAO_Stats2023/03_Output/12.faoRegion_AAWY_millets.pdf")
-print(f1)
-dev.off()
 
 ### Area
 f2 <- df_millets |> filter(`Crop` == "Millets") |> filter(`Region` == "Western Africa" | `Region` == "Eastern Africa" | `Region` == "Central America" | `Region` == "South America" | `Region` == "Southern Asia") |> 
   ggplot(aes(x = Year, y = Area_ha, color = Region)) +
-  geom_line(size = 0.5) +
+  geom_line(linewidth = 0.5) +
   scale_colour_manual(values=cbPalette) +
   labs(title = "Area harvested for millets by region",
        x = "Year",
@@ -126,9 +122,6 @@ f2 <- df_millets |> filter(`Crop` == "Millets") |> filter(`Region` == "Western A
   scale_x_continuous(breaks = seq(min(df_millets$Year), max(df_millets$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.15, .05)), labels = scales::label_number(scale_cut = scales::cut_long_scale(space = FALSE)))
 f2
-pdf("~/Desktop/FAO_Stats2023/03_Output/12.faoRegion_area_millets.pdf")
-print(f2)
-dev.off()
 
 ### Production
 f3 <- df_millets |> filter(`Crop` == "Millets") |> filter(`Region` == "Western Africa" | `Region` == "Eastern Africa" | `Region` == "Central America" | `Region` == "South America" | `Region` == "Southern Asia") |> 
@@ -146,10 +139,6 @@ f3 <- df_millets |> filter(`Crop` == "Millets") |> filter(`Region` == "Western A
   scale_x_continuous(breaks = seq(min(df_millets$Year), max(df_millets$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.15, .05)), labels = scales::label_number(scale_cut = scales::cut_long_scale(space = FALSE)))
 f3
-pdf("~/Desktop/FAO_Stats2023/03_Output/12.faoRegion_production_millets.pdf")
-print(f3)
-dev.off()
-
 
 # Look at different regions
 ### Production
@@ -170,7 +159,5 @@ f7 <- df_millets |>
   scale_x_continuous(breaks = seq(min(df_millets$Year), max(df_millets$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.15, .05)), labels = scales::label_number(scale_cut = scales::cut_long_scale(space = FALSE)))
 f7
-pdf("~/Desktop/FAO_Stats2023/03_Output/12.faoRegion_production_millet_asia.pdf")
-print(f7)
-dev.off()
+
 
