@@ -87,7 +87,7 @@ for (country in countryList$Area) {
     tibble::rownames_to_column(var = "Year")
     
   sorghumProd <- stats_area |> 
-    dplyr::filter(Item == "Sorghum" & Element == "Area harvested") |>
+    dplyr::filter(Item == "Sorghum" & Element == "Production") |>
     dplyr::summarise_at(vars(10:71), sum, na.rm = TRUE) |>
     t() |>
     as.data.frame() |>
