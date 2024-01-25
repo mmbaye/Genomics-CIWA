@@ -19,7 +19,7 @@ library(ggplot2)
 ## The csv file used is: "Production_Crops_Livestock_E_All_Data_NOFLAG.csv". Website notes last update: March 24, 2023. Beware that some of the years are imputed and can be inaccurate (such as aphid/sorghum).
 
 # Edit path to file!!
-rawStatsPath <- "~/Desktop/FAO_Stats2023/01_Data/Production_Crops_Livestock_E_All_Data/Production_Crops_Livestock_E_All_Data_NOFLAG.csv"
+rawStatsPath <- "~/Desktop/Genomics-CIWA/raw_data/Production_Crops_Livestock_E_All_Data_NOFLAG_2022.csv"
 rawStats <- data.table::fread(rawStatsPath)
 
 # Replace "Ethiopia PDR" with "Ethiopia" so all data can be combined under Ethiopia across all years
@@ -48,14 +48,14 @@ for (country in countryList$Area) {
   
   milletsArea <- stats_area |>
     dplyr::filter(Item %in% c("Millet", "Sorghum", "Fonio") & Element == "Area harvested") |>
-    dplyr::summarise_at(vars(10:70), sum, na.rm = TRUE) |>
+    dplyr::summarise_at(vars(10:71), sum, na.rm = TRUE) |>
     t() |>
     as.data.frame() |>
     tibble::rownames_to_column(var = "Year")
 
   milletsProd <- stats_area |>
     dplyr::filter(Item %in% c("Millet", "Sorghum", "Fonio") & Element == "Production") |>
-    summarise_at(vars(10:70), sum, na.rm = TRUE) |>
+    summarise_at(vars(10:71), sum, na.rm = TRUE) |>
     t() |>
     as.data.frame() |>
     tibble::rownames_to_column(var = "Year")
@@ -81,7 +81,7 @@ df_millets <- df_millets |>
 
 # Write files to csv. 
 # Edit path to write file!!
-write.csv(df_millets, "~/Desktop/FAO_Stats2023/03_Output/12.FAO_countries_AAWY_2023_Millets.csv", row.names = FALSE)
+write.csv(df_millets, "~/Desktop/Genomics-CIWA/datasets/02.FAO_Country_MilletsAAWY_2023.csv", row.names = FALSE)
 
 # Visualize (example)
 # Edit paths where pdfs should be saved, or comment out if you don't want them saved.
@@ -106,14 +106,11 @@ milletsAAWY_f <- df_millets |> filter(Crop == "Millets" & Region %in% c("China",
   scale_x_continuous(breaks = seq(min(df_millets$Year), max(df_millets$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.15, .05)))
 milletsAAWY_f
-pdf("~/Desktop/FAO_Stats2023/03_Output/11.country_milletsAAWY.pdf")
-print(milletsAAWY_f)
-dev.off()
 
 # Area
 milletsArea_f <- df_millets |> filter(Crop == "Millets" & Region %in% c("China", "Ethiopia", "United States of America")) |> 
   ggplot(aes(x = Year, y = Area_ha, color = Region)) +
-  geom_line(size = 0.5) +
+  geom_line(linewidth = 0.5) +
   scale_colour_manual(values=cbPalette) +
   labs(title = "Area harvested for millets by country",
        x = "Year",
@@ -126,14 +123,11 @@ milletsArea_f <- df_millets |> filter(Crop == "Millets" & Region %in% c("China",
   scale_x_continuous(breaks = seq(min(df_millets$Year), max(df_millets$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.15, .05)), labels = scales::label_number(scale_cut = scales::cut_long_scale(space = FALSE))) 
 milletsArea_f
-pdf("~/Desktop/FAO_Stats2023/03_Output/11.country_milletsArea.pdf")
-print(milletsArea_f)
-dev.off()
 
 # Production
 milletsProd_f <- df_millets |> filter(Crop == "Millets" & Region %in% c("China", "Ethiopia", "United States of America")) |> 
   ggplot(aes(x = Year, y = AAWY_t_per_ha, color = Region)) +
-  geom_line(size = 0.5) +
+  geom_line(linewidth = 0.5) +
   scale_colour_manual(values=cbPalette) +
   labs(title = "Production for millets by country",
        x = "Year",
@@ -146,6 +140,4 @@ milletsProd_f <- df_millets |> filter(Crop == "Millets" & Region %in% c("China",
   scale_x_continuous(breaks = seq(min(df_millets$Year), max(df_millets$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.15, .05)), labels = scales::label_number(scale_cut = scales::cut_long_scale(space = FALSE))) 
 milletsProd_f
-pdf("~/Desktop/FAO_Stats2023/03_Output/11.country_milletsProd.pdf")
-print(milletsProd_f)
-dev.off()
+

@@ -18,7 +18,7 @@ library(ggplot2)
 ## The csv file used is: "Production_Crops_Livestock_E_All_Data_NOFLAG.csv". Website notes last update: March 24, 2023. Beware that some of the years are imputed and can be inaccurate (such as aphid/sorghum).
 
 # Edit path to file!!
-rawStatsPath <- "~/Desktop/Genomics-CIWA/raw_data/Production_Crops_Livestock_E_All_Data_NOFLAG.csv"
+rawStatsPath <- "~/Desktop/Genomics-CIWA/raw_data/Production_Crops_Livestock_E_All_Data_NOFLAG_2022.csv"
 rawStats <- data.table::fread(rawStatsPath)
 
 # Replace "Ethiopia PDR" with "Ethiopia" so all data can be combined under Ethiopia across all years
@@ -47,14 +47,14 @@ for (country in countryList$Area) {
   
   milletArea <- stats_area |>
     dplyr::filter(Item %in% c("Millet", "Fonio") & Element == "Area harvested") |>
-    dplyr::summarise_at(vars(10:70), sum, na.rm = TRUE) |>
+    dplyr::summarise_at(vars(10:71), sum, na.rm = TRUE) |>
     t() |>
     as.data.frame() |>
     tibble::rownames_to_column(var = "Year")
 
   milletProd <- stats_area |>
     dplyr::filter(Item %in% c("Millet", "Fonio") & Element == "Production") |>
-    summarise_at(vars(10:70), sum, na.rm = TRUE) |>
+    summarise_at(vars(10:71), sum, na.rm = TRUE) |>
     t() |>
     as.data.frame() |>
     tibble::rownames_to_column(var = "Year")
@@ -81,14 +81,14 @@ for (country in countryList$Area) {
 
   sorghumArea <- stats_area |> 
     dplyr::filter(Item == "Sorghum" & Element == "Area harvested") |>
-    dplyr::summarise_at(vars(10:70), sum, na.rm = TRUE) |>
+    dplyr::summarise_at(vars(10:71), sum, na.rm = TRUE) |>
     t() |>
     as.data.frame() |>
     tibble::rownames_to_column(var = "Year")
     
   sorghumProd <- stats_area |> 
-    dplyr::filter(Item == "Sorghum" & Element == "Area harvested") |>
-    dplyr::summarise_at(vars(10:70), sum, na.rm = TRUE) |>
+    dplyr::filter(Item == "Sorghum" & Element == "Production") |>
+    dplyr::summarise_at(vars(10:71), sum, na.rm = TRUE) |>
     t() |>
     as.data.frame() |>
     tibble::rownames_to_column(var = "Year")
@@ -101,7 +101,7 @@ for (country in countryList$Area) {
 
 df_sorghum <- left_join(df_sorghumArea, df_sorghumProd, by = c("Year", "Region")) |>
   dplyr::rename(Area_ha = V1.x, Prod_t = V1.y) |>
-  mutate(Crop = "Cereals, primary")
+  mutate(Crop = "Sorghum")
 
 # Join crop specific data frames together
 countryCrops <- rbind(df_millet, df_sorghum)
@@ -142,14 +142,11 @@ milletAAWY_f <- countryCrops |> filter(Crop == "Millet" & Region %in% c("China",
   scale_x_continuous(breaks = seq(min(countryCrops$Year), max(countryCrops$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.15, .05)))
 milletAAWY_f
-pdf("~/Desktop/FAO_Stats2023/03_Output/12.country_milletSepAAWY.pdf")
-print(milletAAWY_f)
-dev.off()
 
 # Area
 milletArea_f <- countryCrops |> filter(Crop == "Millet" & Region %in% c("China", "Ethiopia", "United States of America")) |> 
   ggplot(aes(x = Year, y = Area_ha, color = Region)) +
-  geom_line(size = 0.5) +
+  geom_line(linewidth = 0.5) +
   scale_colour_manual(values=cbPalette) +
   labs(title = "Area harvested for millet by country",
        x = "Year",
@@ -162,14 +159,11 @@ milletArea_f <- countryCrops |> filter(Crop == "Millet" & Region %in% c("China",
   scale_x_continuous(breaks = seq(min(countryCrops$Year), max(countryCrops$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.15, .05)), labels = scales::label_number(scale_cut = scales::cut_long_scale(space = FALSE))) 
 milletArea_f
-pdf("~/Desktop/FAO_Stats2023/03_Output/12.country_milletSepArea.pdf")
-print(milletArea_f)
-dev.off()
 
 # Production
 milletProd_f <- countryCrops |> filter(Crop == "Millet" & Region %in% c("China", "Ethiopia", "United States of America")) |> 
   ggplot(aes(x = Year, y = AAWY_t_per_ha, color = Region)) +
-  geom_line(size = 0.5) +
+  geom_line(linewidth = 0.5) +
   scale_colour_manual(values=cbPalette) +
   labs(title = "Production for millet by country",
        x = "Year",
@@ -182,6 +176,3 @@ milletProd_f <- countryCrops |> filter(Crop == "Millet" & Region %in% c("China",
   scale_x_continuous(breaks = seq(min(countryCrops$Year), max(countryCrops$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.15, .05)), labels = scales::label_number(scale_cut = scales::cut_long_scale(space = FALSE))) 
 milletProd_f
-pdf("~/Desktop/FAO_Stats2023/03_Output/12.country_milletSepProd.pdf")
-print(milletProd_f)
-dev.off()
