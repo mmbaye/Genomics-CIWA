@@ -14,8 +14,8 @@ library(dplyr)
 library(ggplot2)
 
 # Data
-## Load FAO Stats data as a csv file. This example uses FAO Stats data downloaded November 28, 2023 from https://www.fao.org/faostat/en/#data/QCL using the "Bulk Download" feature for "all data". 
-## The csv file used is: "Production_Crops_Livestock_E_All_Data_NOFLAG.csv". Website notes last update: March 24, 2023. Beware that some of the years are imputed and can be inaccurate (such as aphid/sorghum).
+## Load FAO Stats data as a csv file. This example uses FAO Stats data downloaded January 13, 2024 from https://www.fao.org/faostat/en/#data/QCL using the "Bulk Download" feature for "all data". 
+## The csv file used is:  "Production_Crops_Livestock_E_All_Data_NOFLAG.csv". Website notes last update: Dec 27, 2023. Beware that some of the years are imputed and can be inaccurate (such as aphid/sorghum).
 
 # Edit path to file!!
 rawStatsPath <- "~/Desktop/Genomics-CIWA/raw_data/Production_Crops_Livestock_E_All_Data_NOFLAG_2022.csv"
