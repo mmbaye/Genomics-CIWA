@@ -13,11 +13,11 @@ Sys.Date()
 library(data.table)
 library(dplyr)
 library(ggplot2)
+library(cowplot)
 
 # Data
-## Load FAO Stats data as a csv file. This example uses FAO Stats data downloaded November 28, 2023 from https://www.fao.org/faostat/en/#data/QCL using the "Bulk Download" feature for "all data". 
-## The csv file used is:  "Production_Crops_Livestock_E_All_Data_NOFLAG.csv". Website notes last update: March 24, 2023. Beware that some of the years are imputed and can be inaccurate (such as aphid/sorghum).
-
+## Load FAO Stats data as a csv file. This example uses FAO Stats data downloaded January 13, 2024 from https://www.fao.org/faostat/en/#data/QCL using the "Bulk Download" feature for "all data". 
+## The csv file used is:  "Production_Crops_Livestock_E_All_Data_NOFLAG.csv". Website notes last update: Dec 27, 2023. Beware that some of the years are imputed and can be inaccurate (such as aphid/sorghum).
 # Edit path to file
 rawStatsPath <- "~/Desktop/Genomics-CIWA/raw_data/Production_Crops_Livestock_E_All_Data_NOFLAG_2022.csv"
 rawStats <- data.table::fread(rawStatsPath)
@@ -131,144 +131,153 @@ cbPalette <- c("#999999", "#E69F00", "#56B4E9", "#009E73", "#F0E442", "#0072B2",
 
 ## Millet
 ### AAWY
-f1 <- regionCrops |> filter(`Crop` == "Millet") |> filter(`Region` == "Western Africa" | `Region` == "Eastern Africa" | `Region` == "Central America" | `Region` == "South America" | `Region` == "Southern Asia") |> 
+milletAAWY_region <- regionCrops |> filter(`Crop` == "Millet") |> filter(`Region` == "Southern Asia" | `Region` == "Western Africa" | `Region` == "Eastern Asia" | `Region` == "Eastern Africa" | `Region` == "Northern Africa") |> 
   ggplot(aes(x = Year, y = AAWY_t_per_ha, color = Region)) +
   geom_point(size = .5) +
   geom_smooth(method = "lm", se = FALSE, linewidth=0.5) +
   scale_colour_manual(values=cbPalette) +
-  labs(title = "AAWY for millet by region",
-       x = "Year",
+  labs(x = NULL,
        y = expression(paste("AAWY (t ", ha^{-1},")"))) +
-  theme(axis.text.x = element_text(angle = 45, hjust = 1),
+  theme(axis.text.x = element_blank(),
         panel.background = element_rect(fill = "white"),
         panel.grid.major = element_line(color = "grey", linewidth = 0.2),
         axis.line = element_line(color="black", linewidth = 0.5),
-        legend.position=c(.13,.88)) +
+        legend.title = element_text(size = 0),
+        legend.text = element_text(size = 8),
+        legend.position=c(.1,.9)) +
   scale_x_continuous(breaks = seq(min(regionCrops$Year), max(regionCrops$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.2, .05)))
-f1
+milletAAWY_region
 
 ### Area
-f2 <- regionCrops |> filter(`Crop` == "Millet") |> filter(`Region` == "Western Africa" | `Region` == "Eastern Africa" | `Region` == "Central America" | `Region` == "South America" | `Region` == "Southern Asia") |> 
+milletArea_region <- regionCrops |> filter(`Crop` == "Millet") |> filter(`Region` == "Southern Asia" | `Region` == "Western Africa" | `Region` == "Eastern Asia" | `Region` == "Eastern Africa" | `Region` == "Northern Africa") |> 
   ggplot(aes(x = Year, y = Area_ha, color = Region)) +
   geom_line(linewidth = 0.5) +
   scale_colour_manual(values=cbPalette) +
-  labs(title = "Area harvested for millet by region",
-       x = "Year",
+  labs(x = "Year",
        y = "Area (ha)") +
   theme(axis.text.x = element_text(angle = 45, hjust = 1),
         panel.background = element_rect(fill = "white"),
         panel.grid.major = element_line(color = "grey", linewidth = 0.2),
         axis.line = element_line(color="black", linewidth = 0.5),
-        legend.position=c(.13,.88)) +
+        legend.position = "none") +
   scale_x_continuous(breaks = seq(min(regionCrops$Year), max(regionCrops$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.15, .05)), labels = scales::label_number(scale_cut = scales::cut_long_scale(space = FALSE)))
-f2
+milletArea_region
 
 ### Production
-f3 <- regionCrops |> filter(`Crop` == "Millet") |> filter(`Region` == "Western Africa" | `Region` == "Eastern Africa" | `Region` == "Central America" | `Region` == "South America" | `Region` == "Southern Asia") |> 
+milletProd_region <- regionCrops |> filter(`Crop` == "Millet") |> filter(`Region` == "Southern Asia" | `Region` == "Western Africa" | `Region` == "Eastern Asia" | `Region` == "Eastern Africa" | `Region` == "Northern Africa") |> 
   ggplot(aes(x = Year, y = Prod_t, color = Region)) +
   geom_line(linewidth = 0.5) +
   scale_colour_manual(values=cbPalette) +
-  labs(title = "Millet production by region",
-       x = "Year",
+  labs(x = NULL,
        y = "Production (t)") +
-  theme(axis.text.x = element_text(angle = 45, hjust = 1),
+  theme(axis.text.x = element_blank(),
         panel.background = element_rect(fill = "white"),
         panel.grid.major = element_line(color = "grey", linewidth = 0.2),
         axis.line = element_line(color="black", linewidth = 0.5),
-        legend.position=c(.13,.88)) + 
+        legend.position = "none") + 
   scale_x_continuous(breaks = seq(min(regionCrops$Year), max(regionCrops$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.15, .05)), labels = scales::label_number(scale_cut = scales::cut_long_scale(space = FALSE)))
-f3
+milletProd_region
 
 ## Sorghum
 ### AAWY
-f4 <- regionCrops |> filter(`Crop` == "Sorghum") |> filter(`Region` == "Western Africa" | `Region` == "Eastern Africa" | `Region` == "Central America" | `Region` == "South America" | `Region` == "Southern Asia") |> 
+sorghumAAWY_region <- regionCrops |> filter(`Crop` == "Sorghum") |> filter(`Region` == "Western Africa" | `Region` == "Eastern Africa" | `Region` == "South America" | `Region` == "Northern Africa" | `Region` == "Central America") |> 
   ggplot(aes(x = Year, y = AAWY_t_per_ha, color = Region)) +
   geom_point(size = .5) +
   geom_smooth(method = "lm", se = FALSE, linewidth=0.5) +
   scale_colour_manual(values=cbPalette) +
-  labs(title = "AAWY for sorghum by region",
-       x = "Year",
+  labs(x = NULL,
        y = expression(paste("AAWY (t ", ha^{-1},")"))) +
-  theme(axis.text.x = element_text(angle = 45, hjust = 1),
+  theme(axis.text.x = element_blank(),
         panel.background = element_rect(fill = "white"),
         panel.grid.major = element_line(color = "grey", linewidth = 0.2),
         axis.line = element_line(color="black", linewidth = 0.5),
-        legend.position=c(.13,.88)) +
+        legend.title = element_text(size = 0),
+        legend.text = element_text(size = 8),
+        legend.position=c(.1,.90)) + 
   scale_x_continuous(breaks = seq(min(regionCrops$Year), max(regionCrops$Year), by = 5)) +
-  scale_y_continuous(expand = expansion(mult = c(.2, .05)))
-f4
+  scale_y_continuous(expand = expansion(mult = c(.15, .05)))
+sorghumAAWY_region
 
 ### Area
-f5 <- regionCrops |> filter(`Crop` == "Sorghum") |> filter(`Region` == "Western Africa" | `Region` == "Eastern Africa" | `Region` == "Central America" | `Region` == "South America" | `Region` == "Southern Asia") |> 
+sorghumArea_region <- regionCrops |> filter(`Crop` == "Sorghum") |> filter(`Region` == "Western Africa" | `Region` == "Eastern Africa" | `Region` == "South America" | `Region` == "Northern Africa" | `Region` == "Central America") |> 
   ggplot(aes(x = Year, y = Area_ha, color = Region)) +
   geom_line(linewidth = 0.5) +
   scale_colour_manual(values=cbPalette) +
-  labs(title = "Area harvested for sorghum by region",
-       x = "Year",
+  labs(x = "Year",
        y = "Area (ha)") +
   theme(axis.text.x = element_text(angle = 45, hjust = 1),
         panel.background = element_rect(fill = "white"),
         panel.grid.major = element_line(color = "grey", linewidth = 0.2),
         axis.line = element_line(color="black", linewidth = 0.5),
-        legend.position=c(.13,.88)) +
+        legend.position = "none") +
   scale_x_continuous(breaks = seq(min(regionCrops$Year), max(regionCrops$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.15, .05)), labels = scales::label_number(scale_cut = scales::cut_long_scale(space = FALSE)))
-f5
+sorghumArea_region
 
 ### Production
-f6 <- regionCrops |> filter(`Crop` == "Sorghum") |> filter(`Region` == "Western Africa" | `Region` == "Eastern Africa" | `Region` == "Central America" | `Region` == "South America" | `Region` == "Southern Asia") |> 
+sorghumProd_region <- regionCrops |> filter(`Crop` == "Sorghum") |> filter(`Region` == "Western Africa" | `Region` == "Eastern Africa" | `Region` == "South America" | `Region` == "Northern Africa" | `Region` == "Central America") |> 
   ggplot(aes(x = Year, y = Prod_t, color = Region)) +
   geom_line(linewidth = 0.5) +
   scale_colour_manual(values=cbPalette) +
-  labs(title = "Sorghum production by region",
-       x = "Year",
+  labs(x = NULL,
        y = "Production (t)") +
-  theme(axis.text.x = element_text(angle = 45, hjust = 1),
+  theme(axis.text.x = element_blank(),
         panel.background = element_rect(fill = "white"),
         panel.grid.major = element_line(color = "grey", linewidth = 0.2),
         axis.line = element_line(color="black", linewidth = 0.5),
-        legend.position=c(.13,.88)) + 
+        legend.position = "none") +
   scale_x_continuous(breaks = seq(min(regionCrops$Year), max(regionCrops$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.15, .05)), labels = scales::label_number(scale_cut = scales::cut_long_scale(space = FALSE)))
-f6
+sorghumProd_region
 
-# Look at different regions
-### Production
-## Millet
-f7 <- regionCrops |> 
-  filter(Crop == "Millet" & Region %in% c("Eastern Asia", "Southern Asia", "Western Africa", "Eastern Africa", "Northern America")) |> 
-  ggplot(aes(x = Year, y = Prod_t, color = Region)) +
-  geom_line(linewidth = 0.5) +
-  scale_colour_manual(values=cbPalette) +
-  labs(title = "Millet production by region",
-       x = "Year",
-       y = "Production (t)") +
-  theme(axis.text.x = element_text(angle = 45, hjust = 1),
-        panel.background = element_rect(fill = "white"),
-        panel.grid.major = element_line(color = "grey", linewidth = 0.2),
-        axis.line = element_line(color="black", linewidth = 0.5),
-        legend.position=c(.13,.88)) + 
-  scale_x_continuous(breaks = seq(min(regionCrops$Year), max(regionCrops$Year), by = 5)) +
-  scale_y_continuous(expand = expansion(mult = c(.15, .05)), labels = scales::label_number(scale_cut = scales::cut_long_scale(space = FALSE)))
-f7
+# Make multi-plot figures for publication
 
-## Sorghum
-f8 <- regionCrops |> 
-  filter(Crop == "Sorghum" & Region %in% c("Eastern Asia", "Southern Asia", "Western Africa", "Eastern Africa", "Northern America")) |> 
+## sorghum
+sorghum_combined <- plot_grid(sorghumAAWY_region, sorghumProd_region, sorghumArea_region, ncol = 1, labels = c("A", "B", "C"))
+sorghum_title <- ggdraw() + 
+  draw_label("Figure 1. Sorghum production from 1961-2022 for the top five sorghum producing regions", size = 12, hjust = 0.5)
+sorghum_combined_title <- plot_grid(sorghum_title, sorghum_combined, nrow = 2, rel_heights = c(0.1, 0.87), align = 'v', axis = 't')  
+sorghum_combined_title |> print()
+
+## millets, excluding sorghum
+millets_combined <- plot_grid(milletAAWY_region, milletProd_region, milletArea_region, ncol = 1, labels = c("A", "B", "C"))
+millets_title <- ggdraw() + 
+  draw_label("Figure 2. Millets production, excluding sorghum, from 1961-2022 for the top five millet producing regions", size = 12, hjust = 0.5)
+millets_combined_title <- plot_grid(millets_title, millets_combined, nrow = 2, rel_heights = c(0.1, 0.87), align = 'v', axis = 't')  
+millets_combined_title |> print()
+
+
+# peak at south asia
+
+sorghumProd_SAsia <- regionCrops |> filter(`Crop` == "Sorghum") |> filter(`Region` == "Southern Asia") |>
   ggplot(aes(x = Year, y = Prod_t, color = Region)) +
   geom_line(linewidth = 0.5) +
   scale_colour_manual(values=cbPalette) +
-  labs(title = "Sorghum production by region",
-       x = "Year",
+  labs(x = "Year",
        y = "Production (t)") +
   theme(axis.text.x = element_text(angle = 45, hjust = 1),
         panel.background = element_rect(fill = "white"),
         panel.grid.major = element_line(color = "grey", linewidth = 0.2),
         axis.line = element_line(color="black", linewidth = 0.5),
-        legend.position=c(.13,.88)) + 
+        legend.position = "none") +
   scale_x_continuous(breaks = seq(min(regionCrops$Year), max(regionCrops$Year), by = 5)) +
   scale_y_continuous(expand = expansion(mult = c(.15, .05)), labels = scales::label_number(scale_cut = scales::cut_long_scale(space = FALSE)))
-f8
+sorghumProd_SAsia
+
+sorghumArea_SAsia <- regionCrops |> filter(`Crop` == "Sorghum") |> filter(`Region` == "Southern Asia") |>
+  ggplot(aes(x = Year, y = Area_ha, color = Region)) +
+  geom_line(linewidth = 0.5) +
+  scale_colour_manual(values=cbPalette) +
+  labs(x = "Year",
+       y = "Area (ha)") +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1),
+        panel.background = element_rect(fill = "white"),
+        panel.grid.major = element_line(color = "grey", linewidth = 0.2),
+        axis.line = element_line(color="black", linewidth = 0.5),
+        legend.position = "none") +
+  scale_x_continuous(breaks = seq(min(regionCrops$Year), max(regionCrops$Year), by = 5)) +
+  scale_y_continuous(expand = expansion(mult = c(.15, .05)), labels = scales::label_number(scale_cut = scales::cut_long_scale(space = FALSE)))
+sorghumArea_SAsia
