@@ -1,7 +1,6 @@
 # Calculate AAWY by crop category and FAO predefined region. 
 # Will write the csv file to your location. 
 # You need to edit the path to your input file and the path to where to write the output file. 
-
 # Clear environment
 rm(list=ls())
 
