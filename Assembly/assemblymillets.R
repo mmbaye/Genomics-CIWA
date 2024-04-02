@@ -6,6 +6,7 @@ library(ggtext)
 
 dn<-"~/Dev/Genomics-CIWA/datasets/millet_assemblies_20240322.csv"
 
+
 df<- dn %>% 
   read.csv() %>% 
   drop_na(Last_geographic_origin) %>% 
@@ -29,23 +30,23 @@ dts<-datasets %>%
   st_drop_geometry() %>% 
   select(continent, crop,species) %>% 
   group_by(crop, continent) %>%
-  summarise(Species_count = n(),.groups='drop') %>%
-  mutate(Freq_species= 100*Species_count / sum(Species_count))
+  summarise(Count = n(),.groups='drop') 
+# %>%mutate(Freq_species= 100*Species_count / sum(Species_count))
  
   
 
 dts %>% 
-  ggplot(aes(crop, Freq_species, fill=continent)) +
+  ggplot(aes(crop, Count, fill=continent)) +
   geom_col(show.legend = T)  +
-  scale_fill_brewer(palette = "Spectral")+
+  scale_fill_brewer(palette = "Paired")+
   scale_x_discrete(labels=c("Finger<br>Millet", "Foxtail <br>  Millet",
                             "Indian Barnyard <br> Millet","Little <br>  Millet", 
                             "Pearl <br>  Millet","Proso <br> Millet", "Sorghum ","Tef"))+
   theme_classic() +
-  labs(x="", y="Species Frequency (%)")+
+  labs(x="", y="Number of Assembly")+
     theme(axis.text.x = element_markdown(size=12), 
           axis.text.y = element_text(face = 'bold', size = 12),
-          axis.title.y = element_text(face = 'bold', size = 12),
+          axis.title.y = element_text(face = 'bold', size = 16),
           legend.position = c(0.079,0.85)) 
 
 
