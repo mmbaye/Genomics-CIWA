@@ -47,7 +47,7 @@ dts %>%
     theme(axis.text.x = element_markdown(size=12), 
           axis.text.y = element_text(face = 'bold', size = 12),
           axis.title.y = element_text(face = 'bold', size = 16),
-          legend.position = c(0.95,0.85)) 
+          legend.position = c(0.9,0.85)) 
 
 
 
