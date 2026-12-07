@@ -1,0 +1,201 @@
+culture,culture_en,genre,espece,sous_espece,identifiant,pays,technologie,reference,dans_article,iso3,continent,lectures_longues
+Sorgho,sorghum,Sorghum,bicolor,bicolor,BTx623 v3,USA,"Sanger, Illumina HiSeq 2 500","Paterson et al., 2009; McCormick et al., 2018",oui,USA,Amérique du Nord,non
+Sorgho,sorghum,Sorghum,bicolor,bicolor,Rio,USA,"PacBio RSII, Illumina HiSeq 2500","Cooper et al., 2019",oui,USA,Amérique du Nord,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,Ji2731,China,"Illumina HiSeq 4000, PacBio Sequel, HiC","Tao et al., 2021",oui,CHN,Asie,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,IS12661,Ethiopia,"Illumina HiSeq 4000, PacBio Sequel, HiC","Tao et al., 2021",oui,ETH,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,R93194522,Australia,"Illumina HiSeq 4000, PacBio Sequel, HiC","Tao et al., 2021",oui,AUS,Océanie,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,IS36143,Nigeria,"Illumina HiSeq 4000, PacBio Sequel, HiC","Tao et al., 2021",oui,NGA,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,IS8525,Ethiopia,"Illumina HiSeq 4000, PacBio Sequel, HiC","Tao et al., 2021",oui,ETH,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,verticilliflorum,353,Sudan,"Illumina HiSeq 4000, PacBio Sequel, HiC","Tao et al., 2021",oui,SDN,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,IS929,Sudan,"Illumina HiSeq 4000, PacBio Sequel, HiC","Tao et al., 2021",oui,SDN,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,verticilliflorum,PI 536008,Cameroon,"Illumina HiSeq 4000, PacBio Sequel, HiC","Tao et al., 2021",oui,CMR,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,IS19953,Sierra Leone,"Illumina HiSeq 4000, PacBio Sequel, HiC","Tao et al., 2021",oui,SLE,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,verticilliflorum,AusTRCF317961,Australia,"Illumina HiSeq 4000, PacBio Sequel, HiC","Tao et al., 2021",oui,AUS,Océanie,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 525695,Mali,"Illumina HiSeq 4000, PacBio Sequel, HiC","Tao et al., 2021",oui,MLI,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,drummondii,PI 532566,Chad,"Illumina HiSeq 4000, PacBio Sequel, HiC","Tao et al., 2021",oui,TCD,Afrique,oui
+Sorgho,sorghum,Sorghum,propinquum,NA,S3691-1,Philippines,"Illumina HiSeq 4000, PacBio Sequel, HiC","Tao et al., 2021",non,PHL,Asie,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,Tx2783,USA,"PacBio Sequel, Illumina HiSeq 2500, Bionano mapping","Wang et al., 2021",oui,USA,Amérique du Nord,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,RTx436,USA,"PacBio Sequel, Illumina HiSeq 2500, Bionano mapping","Wang et al., 2021",oui,USA,Amérique du Nord,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,Grassl,Uganda,PacBio Sequel I,"Voelker et al., 2023",oui,UGA,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 297155,Uganda,PacBio Sequel I,"Voelker et al., 2023",oui,UGA,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 655972,USA,PacBio Sequel I,"Voelker et al., 2023",oui,USA,Amérique du Nord,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 229841,South Africa,PacBio Sequel I,"Voelker et al., 2023",oui,ZAF,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 510757,Cameroon,PacBio Sequel I,"Voelker et al., 2023",oui,CMR,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,Rio-UNCC,USA,PacBio Sequel I,"Voelker et al., 2023",oui,USA,Amérique du Nord,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 506069,Togo,PacBio Sequel I,"Voelker et al., 2023",oui,TGO,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 329311,Ethiopia,PacBio Sequel I,"Voelker et al., 2023",oui,ETH,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,Chinese Amber,China,PacBio Sequel I,"Voelker et al., 2023",oui,CHN,Asie,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,Leoti,Hungary,PacBio Sequel I,"Voelker et al., 2023",oui,HUN,Europe,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,RTx430,USA,"ONT MinION, Bionano mapping",Corteva (unpublished),oui,USA,Amérique du Nord,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,BTx623 v5.1,USA,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,USA,Amérique du Nord,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 656111,Puerto Rico,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,PRI,Amérique du Nord,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 656015,Sudan,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,SDN,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 656023,Botswana,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,BWA,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 656027,Sudan,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,SDN,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 656031,Senegal,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,SEN,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 656044,South Africa,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,ZAF,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 656050,Niger,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,NER,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 656057,USA,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,USA,Amérique du Nord,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 597980,USA,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,USA,Amérique du Nord,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 585966,Togo,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,TGO,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 569459,Sudan,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,SDN,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 570071,Sudan,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,SDN,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 565121,Zimbabwe,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,ZWE,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 576434,Nigeria,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,NGA,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 655981,Mali,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,MLI,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 533766,Burkina Faso,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,BFA,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 533869,Tanzania,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,TZA,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 534133,Ethiopia,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,ETH,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 513676,Niger,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,NER,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 329301,Ethiopia,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,ETH,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 329501,Ethiopia,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,ETH,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 660557,Burkina Faso,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,BFA,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 660563,Tanzania,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,TZA,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 660565,Nigeria,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,NGA,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 276816,Ethiopia,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,ETH,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 276837,Ethiopia,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,ETH,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 655988,USA,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,USA,Amérique du Nord,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 180348,India,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,IND,Asie,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 156178,Malawi,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,MWI,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 154987,Eswatini,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,SWZ,Afrique,oui
+Sorgho,sorghum,Sorghum,bicolor,bicolor,PI 154844,Uganda,"PacBio HiFi, HiC, Illumina",DOE-JGI,oui,UGA,Afrique,oui
+Mil à chandelle,pearl millet,Pennisetum,glaucum,NA,Tift 23D2B1-P1-P5,USA,Illumina HiSeq 2000,"Varshney et al., 2017",oui,USA,Amérique du Nord,non
+Mil à chandelle,pearl millet,Pennisetum,glaucum,NA,Tift 23D2B1-P1-P5,USA,"Illumina PE reads, ONT long reads, optical","Salson et al., 2023",oui,USA,Amérique du Nord,oui
+Mil à chandelle,pearl millet,Pennisetum,glaucum,NA,Tift 23D2B1-P1-P5,USA,"PacBio Sequel II HiFi, Bionano mapping, Omni-C","Ramu et al., 2023",oui,USA,Amérique du Nord,oui
+Mil à chandelle,pearl millet,Pennisetum,glaucum,NA,ICMR 06777,India,"PacBio Sequel II HiFi, Bionano mapping, Omni-C","Ramu et al., 2023",oui,IND,Asie,oui
+Mil à chandelle,pearl millet,Pennisetum,glaucum,NA,843B,India,"PacBio Sequel II HiFi, Bionano mapping, Omni-C","Ramu et al., 2023",oui,IND,Asie,oui
+Mil à chandelle,pearl millet,Pennisetum,glaucum,NA,PI 186338,Australia,"PacBio Sequel II HiFi, Bionano mapping, HiC, Illumina HiSeq X","Yan et al., 2023",oui,AUS,Océanie,oui
+Mil à chandelle,pearl millet,Pennisetum,glaucum,NA,PI 250656/K551,Pakistan,"PacBio Sequel II HiFi, Bionano mapping, HiC, Illumina HiSeq X","Yan et al., 2023",oui,PAK,Asie,oui
+Mil à chandelle,pearl millet,Pennisetum,glaucum,NA,PI 343841,Senegal,"PacBio Sequel II HiFi, Bionano mapping, HiC, Illumina HiSeq X","Yan et al., 2023",oui,SEN,Afrique,oui
+Mil à chandelle,pearl millet,Pennisetum,glaucum,NA,"PI 521612, Ngululu",Kenya,"PacBio Sequel II HiFi, Bionano mapping, HiC, Illumina HiSeq X","Yan et al., 2023",oui,KEN,Afrique,oui
+Mil à chandelle,pearl millet,Pennisetum,glaucum,NA,"PI 526529, AMM 1227",Zimbabwe,"PacBio Sequel II HiFi, Bionano mapping, HiC, Illumina HiSeq X","Yan et al., 2023",oui,ZWE,Afrique,oui
+Mil à chandelle,pearl millet,Pennisetum,glaucum,NA,PI 527388,Algeria,"PacBio Sequel II HiFi, Bionano mapping, HiC, Illumina HiSeq X","Yan et al., 2023",oui,DZA,Afrique,oui
+Mil à chandelle,pearl millet,Pennisetum,glaucum,NA,PI 537069,Niger,"PacBio Sequel II HiFi, Bionano mapping, HiC, Illumina HiSeq X","Yan et al., 2023",oui,NER,Afrique,oui
+Mil à chandelle,pearl millet,Pennisetum,glaucum,NA,PI 583800,India,"PacBio Sequel II HiFi, Bionano mapping, HiC, Illumina HiSeq X","Yan et al., 2023",oui,IND,Asie,oui
+Mil à chandelle,pearl millet,Pennisetum,glaucum,NA,PI 587025,Saudi Arabia,"PacBio Sequel II HiFi, Bionano mapping, Hi-C, Illumina HiSeq X","Yan et al., 2023",oui,SAU,Asie,oui
+Mil à chandelle,pearl millet,Pennisetum,glaucum,NA,Tifleaf3,USA,"PacBio Sequel II HiFi, Bionano mapping, HiC, Illumina HiSeq X","Yan et al., 2023",oui,USA,Amérique du Nord,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,Longmi4 v1,China,"PacBio Sequel + RSII, Illumina HiSeq X-ten, BioNano mapping, Hi-C mapping, Hi-C mapping","Shi et al., 2019",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,Longmi4 v2 (phased),China,"PacBio HiFi, Hi-C mapping","Wang et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,Jinshu7 (phased),China,"Illumina HiSeq, PacBio RSII, BioNano mapping, Hi-C mapping","Sun et al., 2023",non,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,"Pm_0390_v1, v2",China,"PacBio RSII, Illumina HiSeq, Hi-C mapping","Zou et al., 2019",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,Jinshu7,China,"PacBio RSII, Illumina HiSeq, BioNano mapping, Hi-C mapping","Sun et al., 2022",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC027,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC040,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC048,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC100,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC136,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC170,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC188,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC204,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC217,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC235,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC244,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC264,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC292,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC310,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC311,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC315,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC328,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC332,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC350,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC360,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC362,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC382,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC398,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC404,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC407,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC418,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC426,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC434,China,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,CHN,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC475,USA,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,USA,Amérique du Nord,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC477,Mongolia,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,MNG,Asie,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC494,Ukraine,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,UKR,Europe,oui
+Millet commun,Proso millet,Panicum,miliaceum,miliaceum,BC498,Spain,"MGISEQ-2000, PacBio Sequel II HiFi, Hi-C mapping","Chen et al., 2023",oui,ESP,Europe,oui
+Petit mil,Little millet,Panicum,sumatrense,NA,OLM 20,India,"PacBio Sequel II HiFi, Hi-C mapping","Das et al., 2024",oui,IND,Asie,oui
+Tef,Teff,Eragrostis,tef,NA,Dabbi,Ethiopia,"PacBio RSII, Illumina HiSeq4000 and Hi-C mapping","VanBuren et al., 2020",oui,ETH,Afrique,oui
+Tef,Teff,Eragrostis,tef,NA,Tsedey,Ethiopia,"Illumina HiSeq2000, 454-FLX","Cannarozzi et al., 2014",oui,ETH,Afrique,non
+Éleusine,Finger millet,Eleusine,coracana,coracana,ML-365,India,Illumina HiSeq4000 & NextSeq500 and SOLiD 5500,"Hittalmani et al., 2017",oui,IND,Asie,non
+Éleusine,Finger millet,Eleusine,coracana,coracana,PR202,India,"Illumina NextSeq500, MiSeq, PacBIo RSII, Bionano mapping","Hatakeyama et al., 2018",oui,IND,Asie,non
+Éleusine,Finger millet,Eleusine,coracana,coracana,KNE 796-S,Kenya,"PacBio Sequel I, Illumina X10 & NovoSeq6000, Hi-C mapping","Devos et al., 2023",oui,KEN,Afrique,oui
+Fonio,Fonio,Digitaria,exilis,NA,CM05836,Mali,"Illumina Hi-Seq 2500 & NovaSeq 6000, Hi-C & Bionano mapping","Abrouk et al., 2020",oui,MLI,Afrique,non
+Millet barnyard indien,Indian barnyard millet,Echinochloa,frumentacea,NA,PI463783,India,"PacBio Sequel II HiFi, DipHiC mapping","Wu et al., 2022",oui,IND,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Yugu1,China,"Sanger ABI3730xl, Roche 454 FLX, Illumina Genome Analyzer II","Bennetzen et al., 2012; Ni et al., 2017",oui,CHN,Asie,non
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Zhang gu,China,"Illumina Genome Analyzer II, and HiSeq 2000","Zhang et al., 2012; Ni et al., 2017",oui,CHN,Asie,non
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,TT8,Taiwan,"Roche 454, Illumina HiSeq2000; Illumina MiSeq","Tsai et al., 2016",oui,TWN,Asie,non
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Huagu11,China,"PacBio Sequel, BGISeq-500, Illumina HiSeq X, Hi-C mapping","Wang et al., 2021",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Xiaomi,China,"PacBio Sequel, PacBio RSII, Illumina HiSeq","Yang et al., 2020",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Yugu18,China,"Illumina NovaSeq 6000, PacBio RSII, BioNano optical maps","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Ci846,Bulgaria,"Illumina NovaSeq 6000, PacBio RSII, BioNano optical maps","He et al., 2023",oui,BGR,Europe,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Liushiri,Japan,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,JPN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Chigu4,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,8311,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Chigu5,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Chigu8,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Jigu19,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Jigu29,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Yugu11,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Yugu2,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Lugu7,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Lugu10,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Jigu12,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Gongai2,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Jigu25,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Chenggu11,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Gonggu60,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Gonggu63,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Longgu31,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Longgu32,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Longgu25,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Changnong35,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Changsheng07,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Jingu21,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Jingu40,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Mengfenggu11,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Jingu29,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Ai88,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Zhaogu1,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Chigu7,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Gonggu6,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Bagu1,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Zhonggu2,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Jigu39,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Yugu19,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Paoziyanguzi-1,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,00000011,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Dazaopi,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Beihuangsihao,Russia,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,RUS,Europe,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Xiaomiaojin,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Heiniangu,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Damaomaogu,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Wanmaozhuanian,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Xiaoqinggu,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Yatache,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,00004937,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Maotigu,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Huangdali,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Maomaoliang,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Qianchuanjingu,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Liushabai,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,liushitianhuangtang,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Huangtoubang,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Qitouhuang,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Longzhuanian,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Jinxiangyu,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Oulihong,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Xiaohonggu,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,00018751,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Xiaohonggu,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,60tianhuanjia,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Dongshangu,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Xiaohuanggu,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Liushizao,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Hongjiugu,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Xiaomi,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Xiaomi,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Gouweisu (xiaosu),China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Baigu,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Guang8,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Gouweisu,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,longzhaonuo,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Nuogu,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
+Millet des oiseaux,Foxtail millet,Setaria,italica,NA,Huangjinmiao,China,"Illumina NovaSeq 6000, PacBio Sequel II","He et al., 2023",oui,CHN,Asie,oui
