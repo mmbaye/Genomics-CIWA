@@ -10,6 +10,10 @@ Application R Shiny associée à l'article :
 - **Production** : surfaces, production et rendement du sorgho et du mil de 1961 à 2022 (FAOSTAT), par région et par pays ; séries temporelles, carte et classement pour une année donnée.
 - **À propos** : référence, sources et contact.
 
+## Apercu App 
+
+![](https://github.com/mmbaye/Genomics-CIWA/blob/main/figures/Apercu_onglet_Assemblages.png)
+
 ## Lancer l'application
 
 ```r
@@ -42,3 +46,9 @@ Ajustements faits par rapport aux fichiers du dépôt :
 - lignes sans assemblage (millet kodo, millet barnyard japonais) retirées ; ces deux cultures restent affichées avec un compte nul ;
 - millet barnyard indien rattaché à *Echinochloa frumentacea*, comme dans l'article ;
 - pays FAO : ajout du code ISO3, correction de trois noms mal encodés (Côte d'Ivoire, Türkiye, Réunion), retrait des agrégats et des anciens États sans équivalent actuel (URSS, Yougoslavie, Tchécoslovaquie, Belgique-Luxembourg, Serbie-et-Monténégro) ; « Sudan (former) » est conservé avec le code SDN.
+
+## maps 
+
+![](https://github.com/mmbaye/Genomics-CIWA/blob/main/maps/maps.png)
+
+![](https://github.com/mmbaye/Genomics-CIWA/blob/main/figures/animimation.gif)
